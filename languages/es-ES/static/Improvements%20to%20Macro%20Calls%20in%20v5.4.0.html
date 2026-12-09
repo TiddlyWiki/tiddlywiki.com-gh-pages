@@ -87,27 +87,22 @@ Result: $one$.
 
 
 
-&lt;/div&gt;</one></p></div><div class="doc-example"><pre><code>\define innermacro(one)
-:$one$:$one$:
-\end innermacro
+&lt;/div&gt;</one></p></div><p>Dynamic parameters are not supported inside filter operands, for example <code>[&lt;mymacro param={{Something}}&gt;]</code>: the text <code>param={{Something}}</code> is passed through literally as an unnamed parameter. Compute the value first and use it in the filter:</p><div class="doc-example"><pre><code>\function inner(one)
+[&lt;one&gt;addprefix[Hello]]
+\end inner
 
-\define mymacro(param)
-|$param$|$param$|
-\end mymacro
+&lt;$let v=&lt;&lt;inner one={{{ [[re]addprefix[The]] }}}&gt;&gt;&gt;
+&lt;$text text={{{ [&lt;v&gt;] }}}/&gt;
+&lt;/$let&gt;
+</code></pre><p>Este es su aspecto:</p><p>\function inner(one)
+[<one>addprefix[Hello]]
+\end inner
 
-&lt;div class=&lt;&lt;mymacro param={{{ [&lt;innermacro one={{$:/palette}}&gt;addprefix[The palette named ]] }}}&gt;&gt;&gt;
-Content
-&lt;/div&gt;
-</code></pre><p>Tiene este aspecto:</p><p>\define innermacro(one)
-:$one$:$one$:
-\end innermacro</p><p>\define mymacro(param)
-|$param$|$param$|
-\end mymacro</p><p><div>
-Content
-</div></p><p>... y su código HTML es:</p><pre>&lt;p&gt;&lt;div class="|The palette named :one={{$:/palette}}:one={{$:/palette}}:|The palette named :one={{$:/palette}}:one={{$:/palette}}:|"&gt;
-Content
-&lt;/div&gt;
-&lt;/p&gt;</pre></div></div>
+
+
+
+
+&lt;/div&gt;</one></p></div></div>
 
 
 </div></p>
