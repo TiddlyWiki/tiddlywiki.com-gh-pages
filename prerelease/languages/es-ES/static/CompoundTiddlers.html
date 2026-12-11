@@ -51,20 +51,20 @@ CompoundTiddlers
 <span class="tc-reveal" hidden="true"></span>
 
 
-</span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><p>Compound tiddlers are a special type of tiddler that can store one or more payload tiddlers. The tiddlers within a compound tiddler are only accessible via special operations, typically with the <a class="tc-tiddlylink tc-tiddlylink-resolves" href="TestCaseWidget.html">TestCaseWidget</a>.</p><p>The compound tiddler format is extremely simple, and includes the notable flaw that it does not permit tiddlers that contain a plus sign (<code>+</code>) on a line by itself. It is not intended as a general purpose way of storing tiddler data.</p><p>Compound tiddlers are identified by having their <a class="tc-tiddlylink tc-tiddlylink-resolves" href="ContentType.html">type field</a> set to <code>text/vnd.tiddlywiki-multiple</code>.</p><p>The content of a compound tiddler consists of a sequence of tiddlers separated by a plus sign (<code>+</code>) on a line by itself. Each tiddler uses the same format as <a class="tc-tiddlylink tc-tiddlylink-resolves" href="TiddlerFiles.html">.tid files</a>.</p><p>For example:</p><pre><code>title: First
-tags: one two
+</span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><p>Compound tiddlers are a special type of tiddler that can store one or more payload tiddlers. The tiddlers within a compound tiddler are only accessible via special operations, typically with the <a class="tc-tiddlylink tc-tiddlylink-resolves" href="TestCaseWidget.html">TestCaseWidget</a>.</p><p>The compound tiddler format is extremely simple, and includes the notable flaw that it does not permit tiddlers that contain a plus sign (<code>+</code>) on a line by itself. It is not intended as a general purpose way of storing tiddler data.</p><p>Compound tiddlers are identified by having their <a class="tc-tiddlylink tc-tiddlylink-resolves" href="ContentType.html">type field</a> set to <code>text/vnd.tiddlywiki-multiple</code>.</p><p>The content of a compound tiddler consists of a sequence of tiddlers separated by a plus sign (<code>+</code>) on a line by itself. Each tiddler uses the same format as <a class="tc-tiddlylink tc-tiddlylink-resolves" href="TiddlerFiles.html">.tid files</a>.</p><p>For example:</p><pre><code class="hljs language-tiddlywiki-filter" data-highlighted="yes"><span class="hljs-string">title:</span> <span class="hljs-string">First</span>
+<span class="hljs-string">tags:</span> <span class="hljs-string">one</span> <span class="hljs-string">two</span>
 
-This is the first tiddler
-+
-title: Second
-tags: three four
+<span class="hljs-string">This</span> <span class="hljs-string">is</span> <span class="hljs-string">the</span> <span class="hljs-string">first</span> <span class="hljs-string">tiddler</span>
+<span class="hljs-operator">+</span>
+<span class="hljs-string">title:</span> <span class="hljs-string">Second</span>
+<span class="hljs-string">tags:</span> <span class="hljs-string">three</span> <span class="hljs-string">four</span>
 
-This is the second tiddler
-+
-title: third
-tags: five six
+<span class="hljs-string">This</span> <span class="hljs-string">is</span> <span class="hljs-string">the</span> <span class="hljs-string">second</span> <span class="hljs-string">tiddler</span>
+<span class="hljs-operator">+</span>
+<span class="hljs-string">title:</span> <span class="hljs-string">third</span>
+<span class="hljs-string">tags:</span> <span class="hljs-string">five</span> <span class="hljs-string">six</span>
 
-This is the third tiddler</code></pre><p>Also see: <a class="tc-tiddlylink tc-tiddlylink-resolves" href="TestCaseTiddlers.html">TestCaseTiddlers</a></p></div>
+<span class="hljs-string">This</span> <span class="hljs-string">is</span> <span class="hljs-string">the</span> <span class="hljs-string">third</span> <span class="hljs-string">tiddler</span></code></pre><p>Also see: <a class="tc-tiddlylink tc-tiddlylink-resolves" href="TestCaseTiddlers.html">TestCaseTiddlers</a></p></div>
 
 
 </div></p>

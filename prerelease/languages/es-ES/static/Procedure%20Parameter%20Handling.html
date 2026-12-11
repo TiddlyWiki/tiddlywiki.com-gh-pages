@@ -60,11 +60,11 @@ Procedure Parameter Handling
 <span class="tc-reveal" hidden="true"></span>
 
 
-</span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><h2 class="">Introduction</h2><p><a class="tc-tiddlylink tc-tiddlylink-resolves" href="Procedures.html">Procedure</a> parameters are made available as variables when the procedure contents are wikified.</p><h2 class="">Accessing Parameters as Variables</h2><p>When procedures are wikified, the parameters can be accessed as variables.</p><p>For example:</p><div class="doc-example"><pre><code>\procedure say-hi(name,address)
-Hi, I'm &lt;&lt;name&gt;&gt; and I live in &lt;&lt;address&gt;&gt;.
-\end
+</span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><h2 class="">Introduction</h2><p><a class="tc-tiddlylink tc-tiddlylink-resolves" href="Procedures.html">Procedure</a> parameters are made available as variables when the procedure contents are wikified.</p><h2 class="">Accessing Parameters as Variables</h2><p>When procedures are wikified, the parameters can be accessed as variables.</p><p>For example:</p><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-keyword">\procedure</span> <span class="hljs-title function_">say-hi</span><span class="hljs-params">(name,address)</span>
+Hi, I&#x27;m <span class="hljs-subst">&lt;&lt;name&gt;&gt;</span> and I live in <span class="hljs-subst">&lt;&lt;address&gt;&gt;</span>.
+<span class="hljs-keyword">\end</span>
 
-&lt;&lt;say-hi name:"Bugs" address:"Rabbit Hole Hill"&gt;&gt;
+<span class="hljs-punctuation">&lt;&lt;</span><span class="hljs-title call_">say-hi</span> <span class="hljs-attr">name</span>:<span class="hljs-string">&quot;Bugs&quot;</span> <span class="hljs-attr">address</span>:<span class="hljs-string">&quot;Rabbit Hole Hill&quot;</span><span class="hljs-punctuation">&gt;&gt;</span>
 </code></pre><p>Este es su aspecto:</p><p>\procedure say-hi(name,address)
 Hi, I'm  and I live in .
 \end</p></div><p>Accessing parameters as variables only works in procedures that are wikified and not, for example, when a procedure is used as an attribute value.

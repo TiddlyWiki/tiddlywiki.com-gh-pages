@@ -51,45 +51,45 @@ Block Quotes in WikiText
 <span class="tc-reveal" hidden="true"></span>
 
 
-</span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><p>There are two ways to produce HTML block quotes in <a class="tc-tiddlylink tc-tiddlylink-resolves" href="TiddlyWiki5.html">TiddlyWiki5</a>, one for content spread across multiple lines, and one for single line content.</p><h1 class="">Multi-line Block Quotes</h1><p>The syntax for multi-line block quotes (<span class="doc-icon"><svg class="tc-image-quote tc-image-button" height="22pt" viewBox="0 0 128 128" width="22pt"><path d="M51.219 117.713V62.199H27.427c0-8.891 1.683-16.401 5.047-22.53 3.365-6.127 9.613-10.754 18.745-13.878V2c-7.45.961-14.36 3.184-20.728 6.669-6.368 3.484-11.835 7.87-16.401 13.157C9.524 27.113 5.98 33.241 3.456 40.21.933 47.18-.21 54.63.03 62.56v55.153H51.22zm76.781 0V62.199h-23.791c0-8.891 1.682-16.401 5.046-22.53 3.365-6.127 9.613-10.754 18.745-13.878V2c-7.45.961-14.359 3.184-20.727 6.669-6.369 3.484-11.836 7.87-16.402 13.157-4.566 5.287-8.11 11.415-10.634 18.384-2.523 6.97-3.665 14.42-3.424 22.35v55.153H128z" fill-rule="evenodd"></path></svg></span>) is:</p><div class="doc-example"><pre><code>&lt;&lt;&lt;
+</span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><p>There are two ways to produce HTML block quotes in <a class="tc-tiddlylink tc-tiddlylink-resolves" href="TiddlyWiki5.html">TiddlyWiki5</a>, one for content spread across multiple lines, and one for single line content.</p><h1 class="">Multi-line Block Quotes</h1><p>The syntax for multi-line block quotes (<span class="doc-icon"><svg class="tc-image-quote tc-image-button" height="22pt" viewBox="0 0 128 128" width="22pt"><path d="M51.219 117.713V62.199H27.427c0-8.891 1.683-16.401 5.047-22.53 3.365-6.127 9.613-10.754 18.745-13.878V2c-7.45.961-14.36 3.184-20.728 6.669-6.368 3.484-11.835 7.87-16.401 13.157C9.524 27.113 5.98 33.241 3.456 40.21.933 47.18-.21 54.63.03 62.56v55.153H51.22zm76.781 0V62.199h-23.791c0-8.891 1.682-16.401 5.046-22.53 3.365-6.127 9.613-10.754 18.745-13.878V2c-7.45.961-14.359 3.184-20.727 6.669-6.369 3.484-11.836 7.87-16.402 13.157-4.566 5.287-8.11 11.415-10.634 18.384-2.523 6.97-3.665 14.42-3.424 22.35v55.153H128z" fill-rule="evenodd"></path></svg></span>) is:</p><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-quote">&lt;&lt;&lt;
 This is a block quoted paragraph
 written in English
-&lt;&lt;&lt;
+&lt;&lt;&lt;</span>
 </code></pre><p>Tiene este aspecto:</p><blockquote class="tc-quote"><p>This is a block quoted paragraph
 written in English
 </p></blockquote><p>... y su código HTML es:</p><pre>&lt;blockquote class="tc-quote"&gt;&lt;p&gt;This is a block quoted paragraph
 written in English
-&lt;/p&gt;&lt;/blockquote&gt;</pre></div><h2 class="">Citation</h2><p>A citation can be added to the quote like this:</p><div class="doc-example"><pre><code>&lt;&lt;&lt;
+&lt;/p&gt;&lt;/blockquote&gt;</pre></div><h2 class="">Citation</h2><p>A citation can be added to the quote like this:</p><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-quote">&lt;&lt;&lt;
 Computers are like a bicycle for our minds
-&lt;&lt;&lt; Steve Jobs
+&lt;&lt;&lt;<span class="hljs-meta"> Steve Jobs</span></span>
 </code></pre><p>Tiene este aspecto:</p><blockquote class="tc-quote"><p>Computers are like a bicycle for our minds
 </p><cite>Steve Jobs</cite></blockquote><p>... y su código HTML es:</p><pre>&lt;blockquote class="tc-quote"&gt;&lt;p&gt;Computers are like a bicycle for our minds
-&lt;/p&gt;&lt;cite&gt;Steve Jobs&lt;/cite&gt;&lt;/blockquote&gt;</pre></div><h2 class="">CSS Classes</h2><p>CSS classes can be added to a block quote:</p><div class="doc-example"><pre><code>&lt;&lt;&lt;.myClass.another-class
+&lt;/p&gt;&lt;cite&gt;Steve Jobs&lt;/cite&gt;&lt;/blockquote&gt;</pre></div><h2 class="">CSS Classes</h2><p>CSS classes can be added to a block quote:</p><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-quote">&lt;&lt;&lt;.myClass.another-class
 Operating systems are like a brick wall for our minds
-&lt;&lt;&lt; Nobody
+&lt;&lt;&lt;<span class="hljs-meta"> Nobody</span></span>
 </code></pre><p>Tiene este aspecto:</p><blockquote class="tc-quote myClass another-class"><p>Operating systems are like a brick wall for our minds
 </p><cite>Nobody</cite></blockquote><p>... y su código HTML es:</p><pre>&lt;blockquote class="tc-quote myClass another-class"&gt;&lt;p&gt;Operating systems are like a brick wall for our minds
-&lt;/p&gt;&lt;cite&gt;Nobody&lt;/cite&gt;&lt;/blockquote&gt;</pre></div><p>The core includes the class <code>tc-big-quote</code> that renders block quotes with outsize double quotes:</p><div class="doc-example"><pre><code>&lt;&lt;&lt;.tc-big-quote
+&lt;/p&gt;&lt;cite&gt;Nobody&lt;/cite&gt;&lt;/blockquote&gt;</pre></div><p>The core includes the class <code>tc-big-quote</code> that renders block quotes with outsize double quotes:</p><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-quote">&lt;&lt;&lt;.tc-big-quote
 A dramatic quote
-&lt;&lt;&lt; Somebody Important
+&lt;&lt;&lt;<span class="hljs-meta"> Somebody Important</span></span>
 </code></pre><p>Tiene este aspecto:</p><blockquote class="tc-quote tc-big-quote"><p>A dramatic quote
 </p><cite>Somebody Important</cite></blockquote><p>... y su código HTML es:</p><pre>&lt;blockquote class="tc-quote tc-big-quote"&gt;&lt;p&gt;A dramatic quote
-&lt;/p&gt;&lt;cite&gt;Somebody Important&lt;/cite&gt;&lt;/blockquote&gt;</pre></div><h1 class="">Single-line Block Quotes</h1><p>The single-line syntax for block quotes is actually an extension of the syntax for <a class="tc-tiddlylink tc-tiddlylink-resolves" href="Lists%2520in%2520WikiText.html">Lists in WikiText</a>. For example:</p><div class="doc-example"><pre><code>&gt; Quoted text
-&gt; Another line of quoted text
-</code></pre><p>Tiene este aspecto:</p><blockquote><div>Quoted text</div><div>Another line of quoted text</div></blockquote><p>... y su código HTML es:</p><pre>&lt;blockquote&gt;&lt;div&gt;Quoted text&lt;/div&gt;&lt;div&gt;Another line of quoted text&lt;/div&gt;&lt;/blockquote&gt;</pre></div><p>You can also nest quotes like this:</p><pre><code>&gt; A top quote
-&gt;&gt; A subquote
-&gt; Another top quote</code></pre><p>Which renders as:</p><blockquote><div>A top quote<blockquote><div>A subquote</div></blockquote></div><div>Another top quote</div></blockquote><p>You can also mix block quotes with other list items. For example:</p><div class="doc-example"><pre><code>* List One
-** List Two
-**&gt; A quote
-**&gt; Another quote
-* List Three
-</code></pre><p>Tiene este aspecto:</p><ul><li>List One<ul><li>List Two<blockquote><div>A quote</div><div>Another quote</div></blockquote></li></ul></li><li>List Three</li></ul><p>... y su código HTML es:</p><pre>&lt;ul&gt;&lt;li&gt;List One&lt;ul&gt;&lt;li&gt;List Two&lt;blockquote&gt;&lt;div&gt;A quote&lt;/div&gt;&lt;div&gt;Another quote&lt;/div&gt;&lt;/blockquote&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;List Three&lt;/li&gt;&lt;/ul&gt;</pre></div><h1 class="">Advanced Wikitext and Block Quotes</h1><p>You can also mix block quotes with paragraphs and other block wikitext. Be mindful of block mode - if other quoted content follows a paragraph, end it with a blank line. The final paragraph in the quote does not need to end with a blank line. If using indentation, make sure <u>not to indent the blank lines</u>. The parser will interpret this as additional inline content and not return to block mode. For example:</p><div class="doc-example"><pre><code>&lt;&lt;&lt; Mixing Block Quotes with Inline Wikitext
-A paragraph appears before other //wikitext//, which needs to end with a blank line.
-
-    * List One
-    ** List Two
-    **&gt; A quote
-"""
+&lt;/p&gt;&lt;cite&gt;Somebody Important&lt;/cite&gt;&lt;/blockquote&gt;</pre></div><h1 class="">Single-line Block Quotes</h1><p>The single-line syntax for block quotes is actually an extension of the syntax for <a class="tc-tiddlylink tc-tiddlylink-resolves" href="Lists%2520in%2520WikiText.html">Lists in WikiText</a>. For example:</p><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-bullet">&gt;</span> Quoted text
+<span class="hljs-bullet">&gt;</span> Another line of quoted text
+</code></pre><p>Tiene este aspecto:</p><blockquote><div>Quoted text</div><div>Another line of quoted text</div></blockquote><p>... y su código HTML es:</p><pre>&lt;blockquote&gt;&lt;div&gt;Quoted text&lt;/div&gt;&lt;div&gt;Another line of quoted text&lt;/div&gt;&lt;/blockquote&gt;</pre></div><p>You can also nest quotes like this:</p><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-bullet">&gt;</span> A top quote
+<span class="hljs-bullet">&gt;&gt;</span> A subquote
+<span class="hljs-bullet">&gt;</span> Another top quote</code></pre><p>Which renders as:</p><blockquote><div>A top quote<blockquote><div>A subquote</div></blockquote></div><div>Another top quote</div></blockquote><p>You can also mix block quotes with other list items. For example:</p><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-bullet">*</span> List One
+<span class="hljs-bullet">**</span> List Two
+<span class="hljs-bullet">**&gt;</span> A quote
+<span class="hljs-bullet">**&gt;</span> Another quote
+<span class="hljs-bullet">*</span> List Three
+</code></pre><p>Tiene este aspecto:</p><ul><li>List One<ul><li>List Two<blockquote><div>A quote</div><div>Another quote</div></blockquote></li></ul></li><li>List Three</li></ul><p>... y su código HTML es:</p><pre>&lt;ul&gt;&lt;li&gt;List One&lt;ul&gt;&lt;li&gt;List Two&lt;blockquote&gt;&lt;div&gt;A quote&lt;/div&gt;&lt;div&gt;Another quote&lt;/div&gt;&lt;/blockquote&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;List Three&lt;/li&gt;&lt;/ul&gt;</pre></div><h1 class="">Advanced Wikitext and Block Quotes</h1><p>You can also mix block quotes with paragraphs and other block wikitext. Be mindful of block mode - if other quoted content follows a paragraph, end it with a blank line. The final paragraph in the quote does not need to end with a blank line. If using indentation, make sure <u>not to indent the blank lines</u>. The parser will interpret this as additional inline content and not return to block mode. For example:</p><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-quote">&lt;&lt;&lt;<span class="hljs-title"> Mixing Block Quotes with Inline Wikitext</span>
+A paragraph appears before other <span class="hljs-emphasis">//wikitext//</span>, which needs to end with a blank line.
+<span class="hljs-bullet">
+    *</span> List One
+<span class="hljs-bullet">    **</span> List Two
+<span class="hljs-bullet">    **&gt;</span> A quote
+<span class="hljs-quote">&quot;&quot;&quot;
 A poem
 with line beaks
 needs to have
@@ -97,18 +97,18 @@ a blank line after
 the final quotes
 if followed
 by other content
-"""
+&quot;&quot;&quot;</span>
 
     &lt;&lt;&lt;&lt; Deep Block Quote
-        A paragraph before other //wikitext//, which ends with a blank line.
+        A paragraph before other <span class="hljs-emphasis">//wikitext//</span>, which ends with a blank line.
 
         ! A Header
         Another paragraph, which needs to end with a blank line.
 
             !! Sub Header
-            A final paragraph, which __does not__ need to end with a blank line as the Block Quote ends.
+            A final paragraph, which <span class="hljs-underline">__does not__</span> need to end with a blank line as the Block Quote ends.
     &lt;&lt;&lt;&lt;
-&lt;&lt;&lt;
+&lt;&lt;&lt;</span>
 </code></pre><p>Tiene este aspecto:</p><blockquote class="tc-quote"><cite>Mixing Block Quotes with Inline Wikitext</cite><p>A paragraph appears before other <em>wikitext</em>, which needs to end with a blank line.</p><ul><li>List One<ul><li>List Two<blockquote><div>A quote</div></blockquote></li></ul></li></ul><p>A poem<br>with line beaks<br>needs to have<br>a blank line after<br>the final quotes<br>if followed<br>by other content<br></p><blockquote class="tc-quote"><cite>Deep Block Quote</cite><p>A paragraph before other <em>wikitext</em>, which ends with a blank line.</p><h1 class="">A Header</h1><p>Another paragraph, which needs to end with a blank line.</p><h2 class="">Sub Header</h2><p>A final paragraph, which <u>does not</u> need to end with a blank line as the Block Quote ends.
 </p><blockquote class="tc-quote"><blockquote class="tc-quote"><p>... y su código HTML es:</p><pre>&lt;blockquote class="tc-quote"&gt;&lt;cite&gt;Mixing Block Quotes with Inline Wikitext&lt;/cite&gt;&lt;p&gt;A paragraph appears before other &lt;em&gt;wikitext&lt;/em&gt;, which needs to end with a blank line.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;List One&lt;ul&gt;&lt;li&gt;List Two&lt;blockquote&gt;&lt;div&gt;A quote&lt;/div&gt;&lt;/blockquote&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;A poem&lt;br&gt;with line beaks&lt;br&gt;needs to have&lt;br&gt;a blank line after&lt;br&gt;the final quotes&lt;br&gt;if followed&lt;br&gt;by other content&lt;br&gt;&lt;/p&gt;&lt;blockquote class="tc-quote"&gt;&lt;cite&gt;Deep Block Quote&lt;/cite&gt;&lt;p&gt;A paragraph before other &lt;em&gt;wikitext&lt;/em&gt;, which ends with a blank line.&lt;/p&gt;&lt;h1 class=""&gt;A Header&lt;/h1&gt;&lt;p&gt;Another paragraph, which needs to end with a blank line.&lt;/p&gt;&lt;h2 class=""&gt;Sub Header&lt;/h2&gt;&lt;p&gt;A final paragraph, which &lt;u&gt;does not&lt;/u&gt; need to end with a blank line as the Block Quote ends.
 &lt;/p&gt;&lt;blockquote class="tc-quote"&gt;&lt;blockquote class="tc-quote"&gt;&lt;/blockquote&gt;&lt;/blockquote&gt;&lt;/blockquote&gt;&lt;/blockquote&gt;</pre><p>&lt;/div&gt;</p></blockquote></blockquote></blockquote></blockquote></div></div>

@@ -38,40 +38,40 @@
 
 {{$:/tags/ViewTemplateTagsFilter||$:/snippets/ListTaggedCascade}}
 
-</pre></p><p>Add the following metadata:</p><pre><code>tags: $:/tags/ControlPanel/Cascades
-caption: {{$:/language/ControlPanel/ViewTemplateTags/Caption}}</code></pre><h3 class="">Adding a New Language Entry</h3><p>It’s important to add related language files. Create a file starting with <code>title: $:/language/ControlPanel/</code>:</p><pre><code>title: $:/language/ControlPanel/
+</pre></p><p>Add the following metadata:</p><pre><code class="hljs language-tiddlywiki" data-highlighted="yes">tags: <span class="hljs-link">$:/tags/ControlPanel/Cascades</span>
+caption: <span class="hljs-punctuation">{{</span>$:/language/ControlPanel/ViewTemplateTags/Caption<span class="hljs-punctuation">}}</span></code></pre><h3 class="">Adding a New Language Entry</h3><p>It’s important to add related language files. Create a file starting with <code>title: $:/language/ControlPanel/</code>:</p><pre><code class="language-unknown">title: $:/language/ControlPanel/
 
 ViewTemplateTags/Caption: View Template Tags
-ViewTemplateTags/Hint: This rule cascade is used by the default view template to dynamically choose the template for displaying the tags area of a tiddler.</code></pre><h3 class="">Adding Default Configuration</h3><p>Similar to the language file, add a config file starting with <code>title: $:/config/ViewTemplateTagsFilters/</code>. For example:</p><pre><code>title: $:/config/ViewTemplateTagsFilters/
-tags: $:/tags/ViewTemplateTagsFilter
+ViewTemplateTags/Hint: This rule cascade is used by the default view template to dynamically choose the template for displaying the tags area of a tiddler.</code></pre><h3 class="">Adding Default Configuration</h3><p>Similar to the language file, add a config file starting with <code>title: $:/config/ViewTemplateTagsFilters/</code>. For example:</p><pre><code class="hljs language-tiddlywiki" data-highlighted="yes">title: <span class="hljs-link">$:/config/ViewTemplateTagsFilters/</span>
+tags: <span class="hljs-link">$:/tags/ViewTemplateTagsFilter</span>
 
-default: [[$:/core/ui/ViewTemplate/tags/default]]</code></pre><p>Different templates may have their own config files. Ensure you’re adding to the correct file or creating a new one if it doesn’t exist.</p><h2 class="">Using the New Cascade</h2><p>This section provides a simplified example based on a real-world use case. It demonstrates how to override the default template with a custom template.</p><h3 class="">Your Template</h3><p>Add the content you want to display conditionally. Update <code>publisher/plugin-name</code> to your plugin’s name.</p><pre><code>code-body: yes
-title: $:/plugins/publisher/plugin-name/EditMode
+default: <span class="hljs-punctuation">[[</span><span class="hljs-link">$:/core/ui/ViewTemplate/tags/default</span><span class="hljs-punctuation">]]</span></code></pre><p>Different templates may have their own config files. Ensure you’re adding to the correct file or creating a new one if it doesn’t exist.</p><h2 class="">Using the New Cascade</h2><p>This section provides a simplified example based on a real-world use case. It demonstrates how to override the default template with a custom template.</p><h3 class="">Your Template</h3><p>Add the content you want to display conditionally. Update <code>publisher/plugin-name</code> to your plugin’s name.</p><pre><code class="hljs language-tiddlywiki" data-highlighted="yes">code-body: yes
+title: <span class="hljs-link">$:/plugins/publisher/plugin-name/EditMode</span>
 
-\whitespace trim
-&lt;$reveal type="nomatch" stateTitle=&lt;&lt;folded-state&gt;&gt; text="hide" tag="div" retain="yes" animate="yes"&gt;
-  &lt;div class="tc-tags-wrapper" style="display:flex"&gt;
-    &lt;$transclude tiddler="$:/core/ui/EditTemplate/tags"/&gt;
-    &lt;$button class="tc-btn-invisible" style="margin-left:1em;"&gt;
-      {{$:/core/images/done-button}}
-      &lt;$action-deletetiddler $tiddler={{{ [[$:/state/edit-view-mode-tags/]addsuffix&lt;storyTiddler&gt;] }}}/&gt;
-    &lt;/$button&gt;
-  &lt;/div&gt;
-&lt;/$reveal&gt;</code></pre><h3 class="">The Condition</h3><p>Write a filter that ends with <code>then[$:/plugins/publisher/plugin-name/EditMode]</code>.</p><pre><code>code-body: yes
-tags: $:/tags/ViewTemplateTagsFilter
-title: $:/plugins/publisher/plugin-name/CascadeEditMode
-list-before: $:/config/ViewTemplateTagsFilters/default
+<span class="hljs-keyword">\whitespace</span> <span class="hljs-keyword">trim</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">$reveal</span> <span class="hljs-attr">type</span>=<span class="hljs-string">&quot;nomatch&quot;</span> <span class="hljs-attr">stateTitle</span>=<span class="hljs-subst">&lt;&lt;folded-state&gt;&gt;</span> <span class="hljs-attr">text</span>=<span class="hljs-string">&quot;hide&quot;</span> <span class="hljs-attr">tag</span>=<span class="hljs-string">&quot;div&quot;</span> <span class="hljs-attr">retain</span>=<span class="hljs-string">&quot;yes&quot;</span> <span class="hljs-attr">animate</span>=<span class="hljs-string">&quot;yes&quot;</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;tc-tags-wrapper&quot;</span> <span class="hljs-attr">style</span>=<span class="hljs-string">&quot;display:flex&quot;</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">$transclude</span> <span class="hljs-attr">tiddler</span>=<span class="hljs-string">&quot;$:/core/ui/EditTemplate/tags&quot;</span>/&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">$button</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;tc-btn-invisible&quot;</span> <span class="hljs-attr">style</span>=<span class="hljs-string">&quot;margin-left:1em;&quot;</span>&gt;</span>
+      <span class="hljs-punctuation">{{</span>$:/core/images/done-button<span class="hljs-punctuation">}}</span>
+      <span class="hljs-tag">&lt;<span class="hljs-name">$action-deletetiddler</span> <span class="hljs-attr">$tiddler</span>=<span class="hljs-punctuation">{{{</span><span class="language-tiddlywiki-filter"> <span class="hljs-punctuation filter-run_">[</span><span class="hljs-params"><span class="hljs-string">[$:/state/edit-view-mode-tags/]</span></span><span class="hljs-title filter-op_">addsuffix</span><span class="hljs-params"><span class="hljs-subst">&lt;storyTiddler&gt;</span></span><span class="hljs-punctuation filter-run_">]</span> </span><span class="hljs-punctuation">}}}</span>/&gt;</span>
+    <span class="hljs-tag">&lt;/<span class="hljs-name">$button</span>&gt;</span>
+  <span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">$reveal</span>&gt;</span></code></pre><h3 class="">The Condition</h3><p>Write a filter that ends with <code>then[$:/plugins/publisher/plugin-name/EditMode]</code>.</p><pre><code class="hljs language-tiddlywiki-filter" data-highlighted="yes"><span class="hljs-string">code-body:</span> <span class="hljs-string">yes</span>
+<span class="hljs-string">tags:</span> <span class="hljs-string">$:/tags/ViewTemplateTagsFilter</span>
+<span class="hljs-string">title:</span> <span class="hljs-string">$:/plugins/publisher/plugin-name/CascadeEditMode</span>
+<span class="hljs-string">list-before:</span> <span class="hljs-string">$:/config/ViewTemplateTagsFilters/default</span>
 
-[[$:/state/edit-view-mode-tags/]addsuffix&lt;currentTiddler&gt;get[text]compare:string:eq[yes]then[$:/plugins/publisher/plugin-name/EditMode]]</code></pre><h3 class="">A Button to Trigger the Condition</h3><pre><code>code-body: yes
-tags: $:/tags/ViewTemplate/Tags
-title: $:/plugins/publisher/plugin-name/TriggerEdit
+<span class="hljs-punctuation filter-run_">[</span><span class="hljs-params"><span class="hljs-string">[$:/state/edit-view-mode-tags/]</span></span><span class="hljs-title filter-op_">addsuffix</span><span class="hljs-params"><span class="hljs-subst">&lt;currentTiddler&gt;</span></span><span class="hljs-title filter-op_">get</span><span class="hljs-params"><span class="hljs-string">[text]</span></span><span class="hljs-title filter-op_">compare</span><span class="hljs-property filter-op-suffix_">:string:eq</span><span class="hljs-params"><span class="hljs-string">[yes]</span></span><span class="hljs-title filter-op_">then</span><span class="hljs-params"><span class="hljs-string">[$:/plugins/publisher/plugin-name/EditMode]</span></span><span class="hljs-punctuation filter-run_">]</span></code></pre><h3 class="">A Button to Trigger the Condition</h3><pre><code class="hljs language-tiddlywiki" data-highlighted="yes">code-body: yes
+tags: <span class="hljs-link">$:/tags/ViewTemplate/Tags</span>
+title: <span class="hljs-link">$:/plugins/publisher/plugin-name/TriggerEdit</span>
 
-\whitespace trim
-&lt;%if [&lt;storyTiddler&gt;get[tags]!is[blank]] %&gt;
-  &lt;$button class="tc-btn-invisible" set={{{ [[$:/state/edit-view-mode-tags/]addsuffix&lt;storyTiddler&gt;] }}} setTo="yes" tooltip="add tags"&gt;
-    {{$:/core/images/new-here-button}}
-  &lt;/$button&gt;
-&lt;%endif%&gt;</code></pre></div>
+<span class="hljs-keyword">\whitespace</span> <span class="hljs-keyword">trim</span>
+<span class="hljs-punctuation">&lt;%</span><span class="hljs-keyword">if</span> <span class="language-tiddlywiki-filter"><span class="hljs-punctuation filter-run_">[</span><span class="hljs-params"><span class="hljs-subst">&lt;storyTiddler&gt;</span></span><span class="hljs-title filter-op_">get</span><span class="hljs-params"><span class="hljs-string">[tags]</span></span><span class="hljs-operator">!</span><span class="hljs-title filter-op_">is</span><span class="hljs-params"><span class="hljs-string">[blank]</span></span><span class="hljs-punctuation filter-run_">]</span> </span><span class="hljs-punctuation">%&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">$button</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;tc-btn-invisible&quot;</span> <span class="hljs-attr">set</span>=<span class="hljs-punctuation">{{{</span><span class="language-tiddlywiki-filter"> <span class="hljs-punctuation filter-run_">[</span><span class="hljs-params"><span class="hljs-string">[$:/state/edit-view-mode-tags/]</span></span><span class="hljs-title filter-op_">addsuffix</span><span class="hljs-params"><span class="hljs-subst">&lt;storyTiddler&gt;</span></span><span class="hljs-punctuation filter-run_">]</span> </span><span class="hljs-punctuation">}}}</span> <span class="hljs-attr">setTo</span>=<span class="hljs-string">&quot;yes&quot;</span> <span class="hljs-attr">tooltip</span>=<span class="hljs-string">&quot;add tags&quot;</span>&gt;</span>
+    <span class="hljs-punctuation">{{</span>$:/core/images/new-here-button<span class="hljs-punctuation">}}</span>
+  <span class="hljs-tag">&lt;/<span class="hljs-name">$button</span>&gt;</span>
+<span class="hljs-punctuation">&lt;%</span><span class="hljs-keyword">endif</span><span class="hljs-punctuation">%&gt;</span></code></pre></div>
 </div></p>
 </section>
 </body>

@@ -69,17 +69,17 @@ variables Operator
 <span class="tc-reveal" hidden="true"></span>
 
 
-</span></div></div><table class="doc-table before-tiddler-body"><tr><th align="left">purpose</th><td>select the names of all the actively defined variables</td></tr><tr><th align="left"><a class="tc-tiddlylink tc-tiddlylink-resolves" href="Filter%2520Syntax.html">input</a></th><td>ignored</td></tr><tr><th align="left"><a class="tc-tiddlylink tc-tiddlylink-resolves" href="Filter%2520Parameter.html">parameter</a></th><td>none</td></tr><tr><th align="left">output</th><td>the names of all the actively defined variables</td></tr></table><p><a class="tc-tiddlylink tc-tiddlylink-resolves" href="Filters.html">Learn more about how to use Filters</a></p><div class="tc-tiddler-body tc-clearfix tc-reveal"><p><a class="tc-tiddlylink tc-tiddlylink-resolves doc-from-version" href="Release%25205.1.20.html"><span class="tc-tiny-gap-right"><svg class="tc-image-info-button tc-image-button" height="22pt" viewBox="0 0 128 128" width="22pt"><g fill-rule="evenodd" transform="translate(.05)"><path d="M64 128c35.346 0 64-28.654 64-64 0-35.346-28.654-64-64-64C28.654 0 0 28.654 0 64c0 35.346 28.654 64 64 64zm0-16c26.51 0 48-21.49 48-48S90.51 16 64 16 16 37.49 16 64s21.49 48 48 48z"></path><circle cx="64" cy="32" r="8"></circle><rect height="56" rx="8" width="16" x="56" y="48"></rect></g></svg></span>Introduced in v5.1.20</a> The primary purpose of the <code>variables</code> operator is to implement the <a class="tc-tiddlylink tc-tiddlylink-resolves" href="dumpvariables%2520Macro.html">dumpvariables Macro</a>:</p><pre><code>\define dumpvariables()
+</span></div></div><table class="doc-table before-tiddler-body"><tr><th align="left">purpose</th><td>select the names of all the actively defined variables</td></tr><tr><th align="left"><a class="tc-tiddlylink tc-tiddlylink-resolves" href="Filter%2520Syntax.html">input</a></th><td>ignored</td></tr><tr><th align="left"><a class="tc-tiddlylink tc-tiddlylink-resolves" href="Filter%2520Parameter.html">parameter</a></th><td>none</td></tr><tr><th align="left">output</th><td>the names of all the actively defined variables</td></tr></table><p><a class="tc-tiddlylink tc-tiddlylink-resolves" href="Filters.html">Learn more about how to use Filters</a></p><div class="tc-tiddler-body tc-clearfix tc-reveal"><p><a class="tc-tiddlylink tc-tiddlylink-resolves doc-from-version" href="Release%25205.1.20.html"><span class="tc-tiny-gap-right"><svg class="tc-image-info-button tc-image-button" height="22pt" viewBox="0 0 128 128" width="22pt"><g fill-rule="evenodd" transform="translate(.05)"><path d="M64 128c35.346 0 64-28.654 64-64 0-35.346-28.654-64-64-64C28.654 0 0 28.654 0 64c0 35.346 28.654 64 64 64zm0-16c26.51 0 48-21.49 48-48S90.51 16 64 16 16 37.49 16 64s21.49 48 48 48z"></path><circle cx="64" cy="32" r="8"></circle><rect height="56" rx="8" width="16" x="56" y="48"></rect></g></svg></span>Introduced in v5.1.20</a> The primary purpose of the <code>variables</code> operator is to implement the <a class="tc-tiddlylink tc-tiddlylink-resolves" href="dumpvariables%2520Macro.html">dumpvariables Macro</a>:</p><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-keyword">\define</span> <span class="hljs-title function_">dumpvariables</span><span class="hljs-params">()</span>
 \whitespace trim
-&lt;ul&gt;
-&lt;$list filter="[variables[]]" variable="varname"&gt;
-&lt;li&gt;
-&lt;strong&gt;&lt;code&gt;&lt;$text text=&lt;&lt;varname&gt;&gt;/&gt;&lt;/code&gt;&lt;/strong&gt;:&lt;br/&gt;
-&lt;$codeblock code={{{ [&lt;varname&gt;getvariable[]] }}}/&gt;
-&lt;/li&gt;
-&lt;/$list&gt;
-&lt;/ul&gt;
-\end
+<span class="hljs-punctuation">&lt;</span>ul<span class="hljs-punctuation">&gt;</span>
+<span class="hljs-punctuation">&lt;</span>$list filter=<span class="hljs-punctuation">&quot;[</span>variables<span class="hljs-punctuation">[]]&quot;</span> variable=<span class="hljs-punctuation">&quot;</span>varname<span class="hljs-punctuation">&quot;&gt;</span>
+<span class="hljs-punctuation">&lt;</span>li<span class="hljs-punctuation">&gt;</span>
+<span class="hljs-punctuation">&lt;</span>strong<span class="hljs-punctuation">&gt;&lt;</span>code<span class="hljs-punctuation">&gt;&lt;</span>$text text=<span class="hljs-punctuation">&lt;</span><span class="hljs-punctuation">&lt;</span>varname<span class="hljs-punctuation">&gt;&gt;/&gt;&lt;/</span>code<span class="hljs-punctuation">&gt;&lt;/</span>strong<span class="hljs-punctuation">&gt;:&lt;</span>br<span class="hljs-punctuation">/&gt;</span>
+<span class="hljs-punctuation">&lt;</span>$codeblock code=<span class="hljs-punctuation">{{{</span> <span class="hljs-punctuation">[&lt;</span>varname<span class="hljs-punctuation">&gt;</span>getvariable<span class="hljs-punctuation">[]]</span> <span class="hljs-punctuation">}}}/&gt;</span>
+<span class="hljs-punctuation">&lt;/</span>li<span class="hljs-punctuation">&gt;</span>
+<span class="hljs-punctuation">&lt;/</span>$list<span class="hljs-punctuation">&gt;</span>
+<span class="hljs-punctuation">&lt;/</span>ul<span class="hljs-punctuation">&gt;</span>
+<span class="hljs-keyword">\end</span>
 </code></pre><p><a class="tc-tiddlylink tc-tiddlylink-resolves" href="variables%2520Operator%2520%2528Examples%2529.html">Examples</a></p></div>
 
 

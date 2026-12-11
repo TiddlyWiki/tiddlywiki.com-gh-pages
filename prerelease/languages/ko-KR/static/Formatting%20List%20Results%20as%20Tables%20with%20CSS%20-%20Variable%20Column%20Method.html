@@ -51,32 +51,32 @@ Formatting List Results as Tables with CSS - Variable Column Method
 <span class="tc-reveal" hidden="true"></span>
 
 
-</span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><p>Sometimes you want the results of a <code>&lt;$list&gt;</code> widget to be formatted in the form of multiple columns, instead of just one straight listing. This method uses CSS to set up listing as  columns. It is responsive, that is,  re-positioning to display fewer columns if the window is too small.</p><p>You don't directly specify a fixed number of columns but instead specify the max-width for the list (which could be a transclusion of the tiddler width) and the width for each item. It lists from left to right, then wraps to a new row.</p><p>For other table-making techniques see also:</p><ul><li><a class="tc-tiddlylink tc-tiddlylink-resolves" href="Formatting%2520List%2520Results%2520as%2520Tables%2520with%2520CSS%2520-%2520Specified%2520Columns%2520Methods.html">Formatting List Results as Tables with CSS - Specified Columns Methods</a></li><li><a class="tc-tiddlylink tc-tiddlylink-resolves" href="Formatting%2520List%2520Results%2520as%2520Tables%2520%2528no%2520CSS%2529.html">Formatting List Results as Tables (no CSS)</a></li></ul><h2 class="">Example listing using 50 existing TiddlyWiki tags</h2><pre><code>&lt;div class="dynamic-table"&gt;
-  &lt;$list filter="[has[tags]tags[]sort[title]first[50]]"&gt;
-    &lt;span class="item"&gt;
-      &lt;$transclude tiddler="$:/core/ui/TagTemplate"/&gt;
-    &lt;/span&gt;
-  &lt;/$list&gt;
-&lt;/div&gt;</code></pre><h2 class="">Example stylesheet to use with listing</h2><pre><code>&lt;style&gt;
-.dynamic-table {
-  max-width:700px; /* could transclude tiddler width instead */
-  -ms-box-orient: vertical; /* might be unnecessary */
-  display: -webkit-box;
-  display: -moz-box;
-  display: -ms-flexbox;
-  display: -moz-flex;
-  display: -webkit-flex;
-  display: inline-flex;
-  -webkit-flex-wrap: wrap;
-  flex-wrap: wrap;
-  flex-direction: row;
+</span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><p>Sometimes you want the results of a <code>&lt;$list&gt;</code> widget to be formatted in the form of multiple columns, instead of just one straight listing. This method uses CSS to set up listing as  columns. It is responsive, that is,  re-positioning to display fewer columns if the window is too small.</p><p>You don't directly specify a fixed number of columns but instead specify the max-width for the list (which could be a transclusion of the tiddler width) and the width for each item. It lists from left to right, then wraps to a new row.</p><p>For other table-making techniques see also:</p><ul><li><a class="tc-tiddlylink tc-tiddlylink-resolves" href="Formatting%2520List%2520Results%2520as%2520Tables%2520with%2520CSS%2520-%2520Specified%2520Columns%2520Methods.html">Formatting List Results as Tables with CSS - Specified Columns Methods</a></li><li><a class="tc-tiddlylink tc-tiddlylink-resolves" href="Formatting%2520List%2520Results%2520as%2520Tables%2520%2528no%2520CSS%2529.html">Formatting List Results as Tables (no CSS)</a></li></ul><h2 class="">Example listing using 50 existing TiddlyWiki tags</h2><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;dynamic-table&quot;</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">$list</span> <span class="hljs-attr">filter</span>=<span class="hljs-string">&quot;<span class="language-tiddlywiki-filter"><span class="hljs-punctuation filter-run_">[</span><span class="hljs-title filter-op_">has</span><span class="hljs-params"><span class="hljs-string">[tags]</span></span><span class="hljs-title filter-op_">tags</span><span class="hljs-params"><span class="hljs-string">[]</span></span><span class="hljs-title filter-op_">sort</span><span class="hljs-params"><span class="hljs-string">[title]</span></span><span class="hljs-title filter-op_">first</span><span class="hljs-params"><span class="hljs-string">[50]</span></span><span class="hljs-punctuation filter-run_">]</span></span>&quot;</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">span</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;item&quot;</span>&gt;</span>
+      <span class="hljs-tag">&lt;<span class="hljs-name">$transclude</span> <span class="hljs-attr">tiddler</span>=<span class="hljs-string">&quot;$:/core/ui/TagTemplate&quot;</span>/&gt;</span>
+    <span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span>
+  <span class="hljs-tag">&lt;/<span class="hljs-name">$list</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span></code></pre><h2 class="">Example stylesheet to use with listing</h2><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-tag">&lt;<span class="hljs-name">style</span>&gt;</span><span class="language-css">
+<span class="hljs-selector-class">.dynamic-table</span> {
+  <span class="hljs-attribute">max-width</span>:<span class="hljs-number">700px</span>; <span class="hljs-comment">/* could transclude tiddler width instead */</span>
+  -ms-<span class="hljs-attribute">box-orient</span>: vertical; <span class="hljs-comment">/* might be unnecessary */</span>
+  <span class="hljs-attribute">display</span>: -webkit-box;
+  <span class="hljs-attribute">display</span>: -moz-box;
+  <span class="hljs-attribute">display</span>: -ms-flexbox;
+  <span class="hljs-attribute">display</span>: -moz-flex;
+  <span class="hljs-attribute">display</span>: -webkit-flex;
+  <span class="hljs-attribute">display</span>: inline-flex;
+  -webkit-<span class="hljs-attribute">flex-wrap</span>: wrap;
+  <span class="hljs-attribute">flex-wrap</span>: wrap;
+  <span class="hljs-attribute">flex-direction</span>: row;
 }
 
-.item {
-  max-width:160px; min-width:160px;
-  flex: 0 0 2em; /* -grow, -shrink, -basis */
+<span class="hljs-selector-class">.item</span> {
+  <span class="hljs-attribute">max-width</span>:<span class="hljs-number">160px</span>; <span class="hljs-attribute">min-width</span>:<span class="hljs-number">160px</span>;
+  <span class="hljs-attribute">flex</span>: <span class="hljs-number">0</span> <span class="hljs-number">0</span> <span class="hljs-number">2em</span>; <span class="hljs-comment">/* -grow, -shrink, -basis */</span>
 }
-&lt;/style&gt;</code></pre><h2 class="">Results</h2><p><div class="dynamic-table">
+</span><span class="hljs-tag">&lt;/<span class="hljs-name">style</span>&gt;</span></code></pre><h2 class="">Results</h2><p><div class="dynamic-table">
   
     <span class="item">
       <span class="tc-tag-list-item">

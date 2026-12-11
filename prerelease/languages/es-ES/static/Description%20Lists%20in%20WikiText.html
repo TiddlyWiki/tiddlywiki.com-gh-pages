@@ -51,26 +51,26 @@ Description Lists in WikiText
 <span class="tc-reveal" hidden="true"></span>
 
 
-</span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><h2 class="">Basic syntax</h2><p>HTML description lists (<abbr title="also known as">AKA</abbr> definition lists) are created with this syntax:</p><div class="doc-example"><pre><code>; Term being described
-: Description / Definition of that term
-; Another term
-: Another description / definition
-</code></pre><p>Tiene este aspecto:</p><dl><dt>Term being described</dt><dd>Description / Definition of that term</dd><dt>Another term</dt><dd>Another description / definition</dd></dl><p>... y su código HTML es:</p><pre>&lt;dl&gt;&lt;dt&gt;Term being described&lt;/dt&gt;&lt;dd&gt;Description / Definition of that term&lt;/dd&gt;&lt;dt&gt;Another term&lt;/dt&gt;&lt;dd&gt;Another description / definition&lt;/dd&gt;&lt;/dl&gt;</pre></div><h2 class="">Multiple terms and descriptions</h2><p>You can create multiple descriptions for a term, or multiple terms with a single description:</p><div class="doc-example"><pre><code>; Mouse
-: A rodent with a small body and a long tail
-: A pointing device used to interact with a computer
-; Apple
-; Pear
-: A type of fruit belonging to the Rosaceae family
-</code></pre><p>Tiene este aspecto:</p><dl><dt>Mouse</dt><dd>A rodent with a small body and a long tail</dd><dd>A pointing device used to interact with a computer</dd><dt>Apple</dt><dt>Pear</dt><dd>A type of fruit belonging to the Rosaceae family</dd></dl><p>... y su código HTML es:</p><pre>&lt;dl&gt;&lt;dt&gt;Mouse&lt;/dt&gt;&lt;dd&gt;A rodent with a small body and a long tail&lt;/dd&gt;&lt;dd&gt;A pointing device used to interact with a computer&lt;/dd&gt;&lt;dt&gt;Apple&lt;/dt&gt;&lt;dt&gt;Pear&lt;/dt&gt;&lt;dd&gt;A type of fruit belonging to the Rosaceae family&lt;/dd&gt;&lt;/dl&gt;</pre></div><h2 class="">Nested description lists</h2><p>Description lists may also be nested to create lists within lists:</p><div class="doc-example"><pre><code>; Coffee
-: A beverage prepared from roasted coffee beans
-:; Black coffee
-:: Coffee served without any additives
-:; Milk coffee
-:: Coffee combined with steamed or frothed milk
-::; Latte
-::: A coffee made with espresso and steamed milk
-; Tea
-: A beverage typically made from tea leaves
+</span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><h2 class="">Basic syntax</h2><p>HTML description lists (<abbr title="also known as">AKA</abbr> definition lists) are created with this syntax:</p><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-bullet">;</span> Term being described
+<span class="hljs-bullet">:</span> Description / Definition of that term
+<span class="hljs-bullet">;</span> Another term
+<span class="hljs-bullet">:</span> Another description / definition
+</code></pre><p>Tiene este aspecto:</p><dl><dt>Term being described</dt><dd>Description / Definition of that term</dd><dt>Another term</dt><dd>Another description / definition</dd></dl><p>... y su código HTML es:</p><pre>&lt;dl&gt;&lt;dt&gt;Term being described&lt;/dt&gt;&lt;dd&gt;Description / Definition of that term&lt;/dd&gt;&lt;dt&gt;Another term&lt;/dt&gt;&lt;dd&gt;Another description / definition&lt;/dd&gt;&lt;/dl&gt;</pre></div><h2 class="">Multiple terms and descriptions</h2><p>You can create multiple descriptions for a term, or multiple terms with a single description:</p><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-bullet">;</span> Mouse
+<span class="hljs-bullet">:</span> A rodent with a small body and a long tail
+<span class="hljs-bullet">:</span> A pointing device used to interact with a computer
+<span class="hljs-bullet">;</span> Apple
+<span class="hljs-bullet">;</span> Pear
+<span class="hljs-bullet">:</span> A type of fruit belonging to the Rosaceae family
+</code></pre><p>Tiene este aspecto:</p><dl><dt>Mouse</dt><dd>A rodent with a small body and a long tail</dd><dd>A pointing device used to interact with a computer</dd><dt>Apple</dt><dt>Pear</dt><dd>A type of fruit belonging to the Rosaceae family</dd></dl><p>... y su código HTML es:</p><pre>&lt;dl&gt;&lt;dt&gt;Mouse&lt;/dt&gt;&lt;dd&gt;A rodent with a small body and a long tail&lt;/dd&gt;&lt;dd&gt;A pointing device used to interact with a computer&lt;/dd&gt;&lt;dt&gt;Apple&lt;/dt&gt;&lt;dt&gt;Pear&lt;/dt&gt;&lt;dd&gt;A type of fruit belonging to the Rosaceae family&lt;/dd&gt;&lt;/dl&gt;</pre></div><h2 class="">Nested description lists</h2><p>Description lists may also be nested to create lists within lists:</p><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-bullet">;</span> Coffee
+<span class="hljs-bullet">:</span> A beverage prepared from roasted coffee beans
+<span class="hljs-bullet">:;</span> Black coffee
+<span class="hljs-bullet">::</span> Coffee served without any additives
+<span class="hljs-bullet">:;</span> Milk coffee
+<span class="hljs-bullet">::</span> Coffee combined with steamed or frothed milk
+<span class="hljs-bullet">::;</span> Latte
+<span class="hljs-bullet">:::</span> A coffee made with espresso and steamed milk
+<span class="hljs-bullet">;</span> Tea
+<span class="hljs-bullet">:</span> A beverage typically made from tea leaves
 </code></pre><p>Tiene este aspecto:</p><dl><dt>Coffee</dt><dd>A beverage prepared from roasted coffee beans<dl><dt>Black coffee</dt><dd>Coffee served without any additives</dd><dt>Milk coffee</dt><dd>Coffee combined with steamed or frothed milk<dl><dt>Latte</dt><dd>A coffee made with espresso and steamed milk</dd></dl></dd></dl></dd><dt>Tea</dt><dd>A beverage typically made from tea leaves</dd></dl><p>... y su código HTML es:</p><pre>&lt;dl&gt;&lt;dt&gt;Coffee&lt;/dt&gt;&lt;dd&gt;A beverage prepared from roasted coffee beans&lt;dl&gt;&lt;dt&gt;Black coffee&lt;/dt&gt;&lt;dd&gt;Coffee served without any additives&lt;/dd&gt;&lt;dt&gt;Milk coffee&lt;/dt&gt;&lt;dd&gt;Coffee combined with steamed or frothed milk&lt;dl&gt;&lt;dt&gt;Latte&lt;/dt&gt;&lt;dd&gt;A coffee made with espresso and steamed milk&lt;/dd&gt;&lt;/dl&gt;&lt;/dd&gt;&lt;/dl&gt;&lt;/dd&gt;&lt;dt&gt;Tea&lt;/dt&gt;&lt;dd&gt;A beverage typically made from tea leaves&lt;/dd&gt;&lt;/dl&gt;</pre></div></div>
 
 

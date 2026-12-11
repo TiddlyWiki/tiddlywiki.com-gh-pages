@@ -18,53 +18,53 @@
 <p><div class="tc-static-alert"><div class="tc-static-alert-inner">This page is part of a static HTML representation of the TiddlyWiki at <a class="tc-tiddlylink-external" href="https://tiddlywiki.com/" rel="noopener noreferrer" target="_blank">https://tiddlywiki.com/</a></div></div>
 </p>
 <section class="tc-story-river tc-static-story-river">
-<p><div class="tc-tiddler-frame tc-tiddler-view-frame tc-tiddler-exists  tc-tagged-RangeWidget" data-tags="RangeWidget" data-tiddler-title="RangeWidget Example" role="article"><div class="tc-tiddler-title tc-clearfix"><div class="tc-titlebar"><span class="tc-tiddler-controls"><button aria-expanded="false" aria-label="plus" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fmore-tiddler-actions" title="Actions supplémentaires"></button><span class="tc-reveal" hidden="true"></span><button aria-label="Édite ce tiddler" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fedit" title="Édite ce tiddler"></button><button aria-label="fermer" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fclose" title="Ferme ce tiddler"></button></span><span><h2 class="tc-title">RangeWidget Example</h2></span></div><div class="tc-tiddler-info tc-popup-handle tc-reveal" hidden="true"></div></div><div class="tc-reveal"></div><div class="tc-reveal"><div class="tc-subtitle tc-clearfix">7 mars 2021 à 10h20</div></div><div class="tc-reveal"><div class="tc-tags-wrapper"><span class="tc-tag-list-item" data-tag-title="RangeWidget"><span aria-expanded="false" class="tc-tag-label tc-btn-invisible" draggable="true" style="fill:#333333;color:#333333;">RangeWidget</span><span class="tc-drop-down tc-reveal" hidden="true"></span></span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><h2 class="">Using Actions</h2><p><input class="" max="10" min="-1" step="1" type="range" value="1"> </p><p><input class="" max="1" min="0" step=".01" type="range" value=".01">  </p><p><label class="tc-checkbox "><input type="checkbox"><span> Show log</span></label> <button class="">Clear Log</button></p><p><span class="tc-reveal" hidden="true"></span></p><hr><p>The wikitext of this example is shown below:</p><pre><code>\define getText() $(text)$ - value: $(value)$ - changed: $(actionValueHasChanged)$
+<p><div class="tc-tiddler-frame tc-tiddler-view-frame tc-tiddler-exists  tc-tagged-RangeWidget" data-tags="RangeWidget" data-tiddler-title="RangeWidget Example" role="article"><div class="tc-tiddler-title tc-clearfix"><div class="tc-titlebar"><span class="tc-tiddler-controls"><button aria-expanded="false" aria-label="plus" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fmore-tiddler-actions" title="Actions supplémentaires"></button><span class="tc-reveal" hidden="true"></span><button aria-label="Édite ce tiddler" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fedit" title="Édite ce tiddler"></button><button aria-label="fermer" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fclose" title="Ferme ce tiddler"></button></span><span><h2 class="tc-title">RangeWidget Example</h2></span></div><div class="tc-tiddler-info tc-popup-handle tc-reveal" hidden="true"></div></div><div class="tc-reveal"></div><div class="tc-reveal"><div class="tc-subtitle tc-clearfix">7 mars 2021 à 10h20</div></div><div class="tc-reveal"><div class="tc-tags-wrapper"><span class="tc-tag-list-item" data-tag-title="RangeWidget"><span aria-expanded="false" class="tc-tag-label tc-btn-invisible" draggable="true" style="fill:#333333;color:#333333;">RangeWidget</span><span class="tc-drop-down tc-reveal" hidden="true"></span></span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><h2 class="">Using Actions</h2><p><input class="" max="10" min="-1" step="1" type="range" value="1"> </p><p><input class="" max="1" min="0" step=".01" type="range" value=".01">  </p><p><label class="tc-checkbox "><input type="checkbox"><span> Show log</span></label> <button class="">Clear Log</button></p><p><span class="tc-reveal" hidden="true"></span></p><hr><p>The wikitext of this example is shown below:</p><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-keyword">\define</span> <span class="hljs-title function_">getText</span><span class="hljs-params">()</span> <span class="hljs-subst">$(text)$</span> - value<span class="hljs-punctuation">:</span> <span class="hljs-subst">$(value)$</span> - changed<span class="hljs-punctuation">:</span> <span class="hljs-subst">$(actionValueHasChanged)$</span>
 
-\define range-log(text:"", value:"", tiddler:"$:/temp/range/log")
-&lt;$vars text="""$text$""" value="""$value$""" &gt;
-&lt;$action-setfield $tiddler="""$tiddler$""" $index=&lt;&lt;now "0hh-0mm-0ss:0XXX"&gt;&gt; $value=&lt;&lt;getText&gt;&gt;/&gt;
-&lt;/$vars&gt;
-\end
+<span class="hljs-keyword">\define</span> <span class="hljs-title function_">range-log</span><span class="hljs-params">(text:<span class="hljs-string">&quot;&quot;</span>, value:<span class="hljs-string">&quot;&quot;</span>, tiddler:<span class="hljs-string">&quot;$:/temp/range/log&quot;</span>)</span>
+<span class="hljs-punctuation">&lt;</span>$vars text=<span class="hljs-punctuation">&quot;&quot;&quot;</span><span class="hljs-subst">$text$</span><span class="hljs-punctuation">&quot;&quot;&quot;</span> value=<span class="hljs-punctuation">&quot;&quot;&quot;</span><span class="hljs-subst">$value$</span><span class="hljs-punctuation">&quot;&quot;&quot;</span> <span class="hljs-punctuation">&gt;</span>
+<span class="hljs-punctuation">&lt;</span>$action-setfield $tiddler=<span class="hljs-punctuation">&quot;&quot;&quot;</span><span class="hljs-subst">$tiddler$</span><span class="hljs-punctuation">&quot;&quot;&quot;</span> $index=<span class="hljs-punctuation">&lt;</span><span class="hljs-punctuation">&lt;</span>now <span class="hljs-punctuation">&quot;</span>0hh-0mm-0ss<span class="hljs-punctuation">:</span>0XXX<span class="hljs-punctuation">&quot;&gt;&gt;</span> $value=<span class="hljs-punctuation">&lt;</span><span class="hljs-punctuation">&lt;</span>getText<span class="hljs-punctuation">&gt;&gt;/&gt;</span>
+<span class="hljs-punctuation">&lt;/</span>$vars<span class="hljs-punctuation">&gt;</span>
+<span class="hljs-keyword">\end</span>
 
-\define clear-range-log(tiddler:"$:/temp/range/log")
-&lt;$action-setfield $tiddler="""$tiddler$""" text="{}" show=show/&gt;
-\end
+<span class="hljs-keyword">\define</span> <span class="hljs-title function_">clear-range-log</span><span class="hljs-params">(tiddler:<span class="hljs-string">&quot;$:/temp/range/log&quot;</span>)</span>
+<span class="hljs-punctuation">&lt;</span>$action-setfield $tiddler=<span class="hljs-punctuation">&quot;&quot;&quot;</span><span class="hljs-subst">$tiddler$</span><span class="hljs-punctuation">&quot;&quot;&quot;</span> text=<span class="hljs-punctuation">&quot;{}&quot;</span> show=show<span class="hljs-punctuation">/&gt;</span>
+<span class="hljs-keyword">\end</span>
 
-\define logTiddler()$:/temp/range/log
+<span class="hljs-keyword">\define</span> <span class="hljs-title function_">logTiddler</span><span class="hljs-params">()</span><span class="hljs-punctuation">$:</span><span class="hljs-punctuation">/</span>temp<span class="hljs-punctuation">/</span>range<span class="hljs-punctuation">/</span>log
 
-\define clearLogButton()&lt;$button actions=&lt;&lt;clear-range-log&gt;&gt;&gt;Clear Log&lt;/$button&gt;
+<span class="hljs-keyword">\define</span> <span class="hljs-title function_">clearLogButton</span><span class="hljs-params">()</span><span class="hljs-punctuation">&lt;</span>$button actions=<span class="hljs-punctuation">&lt;</span><span class="hljs-punctuation">&lt;</span>clear-range-log<span class="hljs-punctuation">&gt;&gt;&gt;</span>Clear Log<span class="hljs-punctuation">&lt;/</span>$button<span class="hljs-punctuation">&gt;</span>
 
-\define actionsStop()
-&lt;$macrocall $name="range-log" text="                    actionsStop" value=&lt;&lt;actionValue&gt;&gt; /&gt;
-\end
+<span class="hljs-keyword">\define</span> <span class="hljs-title function_">actionsStop</span><span class="hljs-params">()</span>
+<span class="hljs-punctuation">&lt;</span>$macrocall $name=<span class="hljs-punctuation">&quot;</span>range-log<span class="hljs-punctuation">&quot;</span> text=<span class="hljs-punctuation">&quot;</span>                    actionsStop<span class="hljs-punctuation">&quot;</span> value=<span class="hljs-punctuation">&lt;</span><span class="hljs-punctuation">&lt;</span>actionValue<span class="hljs-punctuation">&gt;&gt;</span> <span class="hljs-punctuation">/&gt;</span>
+<span class="hljs-keyword">\end</span>
 
-\define actionsStart()
-&lt;$macrocall $name="range-log" text="                    actionsStart" value=&lt;&lt;actionValue&gt;&gt; /&gt;
-\end
+<span class="hljs-keyword">\define</span> <span class="hljs-title function_">actionsStart</span><span class="hljs-params">()</span>
+<span class="hljs-punctuation">&lt;</span>$macrocall $name=<span class="hljs-punctuation">&quot;</span>range-log<span class="hljs-punctuation">&quot;</span> text=<span class="hljs-punctuation">&quot;</span>                    actionsStart<span class="hljs-punctuation">&quot;</span> value=<span class="hljs-punctuation">&lt;</span><span class="hljs-punctuation">&lt;</span>actionValue<span class="hljs-punctuation">&gt;&gt;</span> <span class="hljs-punctuation">/&gt;</span>
+<span class="hljs-keyword">\end</span>
 
-\define actions()
-&lt;$macrocall $name="range-log" text="actions" value=&lt;&lt;actionValue&gt;&gt; /&gt;
-\end
+<span class="hljs-keyword">\define</span> <span class="hljs-title function_">actions</span><span class="hljs-params">()</span>
+<span class="hljs-punctuation">&lt;</span>$macrocall $name=<span class="hljs-punctuation">&quot;</span>range-log<span class="hljs-punctuation">&quot;</span> text=<span class="hljs-punctuation">&quot;</span>actions<span class="hljs-punctuation">&quot;</span> value=<span class="hljs-punctuation">&lt;</span><span class="hljs-punctuation">&lt;</span>actionValue<span class="hljs-punctuation">&gt;&gt;</span> <span class="hljs-punctuation">/&gt;</span>
+<span class="hljs-keyword">\end</span>
 
-!! Using Actions
+<span class="hljs-section">!! Using Actions</span>
 
-&lt;$range tiddler="$:/temp/range/1__" min="-1" max="10" default="1" increment="1"
-  actionsStart=&lt;&lt;actionsStart&gt;&gt; actionsStop=&lt;&lt;actionsStop&gt;&gt; actions=&lt;&lt;actions&gt;&gt;/&gt; {{$:/temp/range/1__}}
+<span class="hljs-tag">&lt;<span class="hljs-name">$range</span> <span class="hljs-attr">tiddler</span>=<span class="hljs-string">&quot;$:/temp/range/1__&quot;</span> <span class="hljs-attr">min</span>=<span class="hljs-string">&quot;<span class="language-tiddlywiki-filter"><span class="hljs-operator">-</span><span class="hljs-string">1</span></span>&quot;</span> <span class="hljs-attr">max</span>=<span class="hljs-string">&quot;10&quot;</span> <span class="hljs-attr">default</span>=<span class="hljs-string">&quot;1&quot;</span> <span class="hljs-attr">increment</span>=<span class="hljs-string">&quot;1&quot;</span>
+  <span class="hljs-attr">actionsStart</span>=<span class="hljs-subst">&lt;&lt;actionsStart&gt;&gt;</span> <span class="hljs-attr">actionsStop</span>=<span class="hljs-subst">&lt;&lt;actionsStop&gt;&gt;</span> <span class="hljs-attr">actions</span>=<span class="hljs-subst">&lt;&lt;actions&gt;&gt;</span>/&gt;</span> <span class="hljs-punctuation">{{</span>$:/temp/range/1__<span class="hljs-punctuation">}}</span>
 
-&lt;$range tiddler="$:/temp/range/__2" min="0" max="1" default=".01" increment=".01"
-  actionsStart=&lt;&lt;actionsStart&gt;&gt; actionsStop=&lt;&lt;actionsStop&gt;&gt; actions=&lt;&lt;actions&gt;&gt; /&gt; {{$:/temp/range/__2}} 
+<span class="hljs-tag">&lt;<span class="hljs-name">$range</span> <span class="hljs-attr">tiddler</span>=<span class="hljs-string">&quot;$:/temp/range/__2&quot;</span> <span class="hljs-attr">min</span>=<span class="hljs-string">&quot;0&quot;</span> <span class="hljs-attr">max</span>=<span class="hljs-string">&quot;1&quot;</span> <span class="hljs-attr">default</span>=<span class="hljs-string">&quot;.01&quot;</span> <span class="hljs-attr">increment</span>=<span class="hljs-string">&quot;.01&quot;</span>
+  <span class="hljs-attr">actionsStart</span>=<span class="hljs-subst">&lt;&lt;actionsStart&gt;&gt;</span> <span class="hljs-attr">actionsStop</span>=<span class="hljs-subst">&lt;&lt;actionsStop&gt;&gt;</span> <span class="hljs-attr">actions</span>=<span class="hljs-subst">&lt;&lt;actions&gt;&gt;</span> /&gt;</span> <span class="hljs-punctuation">{{</span>$:/temp/range/__2<span class="hljs-punctuation">}}</span> 
 
-&lt;$checkbox tiddler=&lt;&lt;logTiddler&gt;&gt; field="show" checked="show" unchecked="hide"&gt; Show log&lt;/$checkbox&gt; &lt;&lt;clearLogButton&gt;&gt;
+<span class="hljs-tag">&lt;<span class="hljs-name">$checkbox</span> <span class="hljs-attr">tiddler</span>=<span class="hljs-subst">&lt;&lt;logTiddler&gt;&gt;</span> <span class="hljs-attr">field</span>=<span class="hljs-string">&quot;show&quot;</span> <span class="hljs-attr">checked</span>=<span class="hljs-string">&quot;show&quot;</span> <span class="hljs-attr">unchecked</span>=<span class="hljs-string">&quot;hide&quot;</span>&gt;</span> Show log<span class="hljs-tag">&lt;/<span class="hljs-name">$checkbox</span>&gt;</span> <span class="hljs-subst">&lt;&lt;clearLogButton&gt;&gt;</span>
 
-&lt;$reveal stateTitle=&lt;&lt;logTiddler&gt;&gt; stateField="show" type="match" text="show"&gt;
-&lt;$transclude tiddler=&lt;&lt;logTiddler&gt;&gt; /&gt;
-&lt;/$reveal&gt;
+<span class="hljs-tag">&lt;<span class="hljs-name">$reveal</span> <span class="hljs-attr">stateTitle</span>=<span class="hljs-subst">&lt;&lt;logTiddler&gt;&gt;</span> <span class="hljs-attr">stateField</span>=<span class="hljs-string">&quot;show&quot;</span> <span class="hljs-attr">type</span>=<span class="hljs-string">&quot;match&quot;</span> <span class="hljs-attr">text</span>=<span class="hljs-string">&quot;show&quot;</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">$transclude</span> <span class="hljs-attr">tiddler</span>=<span class="hljs-subst">&lt;&lt;logTiddler&gt;&gt;</span> /&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">$reveal</span>&gt;</span>
 
----
-
+<span class="hljs-section">---
+</span>
 The wikitext of this example is shown below:
 
-&lt;$codeblock code={{RangeWidget Example!!text}}/&gt;
+<span class="hljs-tag">&lt;<span class="hljs-name">$codeblock</span> <span class="hljs-attr">code</span>=<span class="hljs-punctuation">{{</span>RangeWidget Example<span class="hljs-punctuation">!!</span>text<span class="hljs-punctuation">}}</span>/&gt;</span>
 </code></pre></div>
 
 

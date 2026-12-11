@@ -2989,6 +2989,138 @@ a.tc-tiddlylink:hover {
 	width: 100%;
 	display: none;
 }
+/* filter prefix */
+.hljs-property.suffix_ {
+  color: #cb4b16;
+}.hljs-operator ~ .hljs-property.suffix_ {
+  color: #0050a0;
+}.hljs-operator.filter_ {
+  font-weight: bold;
+  color: #0050a0;
+}.hljs-params.variable_ {
+  font-weight: bold;
+}.hljs-variable.filter_ {
+  font-weight: normal;
+}.hljs-function.title_ {
+  font-weight: bold;
+}.hljs-subst {
+  color: purple;
+}.hljs-snippet {
+  color: #333333;
+  -webkit-text-size-adjust:none;
+}
+/*
+  Theme: TiddlyWiki
+*/:root {
+	--hljs-base-muted: #808080;
+	--hljs-base-red: #dc3130;
+	--hljs-base-orange : #cb4b16;
+	--hljs-base-yellow : #b58900;
+	--hljs-base-green: #859900;
+	--hljs-base-cyan : #2aa198;
+	--hljs-base-blue : #268ad3;
+	--hljs-base-violet : #6c71c4;
+	--hljs-base-magenta : #d3368a;
+}pre code.hljs {
+	background: inherit;
+	display: block;
+	overflow-x: auto;
+}.hljs {
+	background: #f8f8f8;
+	color: #333333;
+	-webkit-text-size-adjust:none;
+}.hljs-comment,
+.hljs-code,
+.hljs-quote,
+.hljs-formula {
+	color: var(--hljs-base-muted);
+}.hljs-symbol,
+.hljs-operator,
+.hljs-deletion,
+.hljs-section {
+	color: var(--hljs-base-red);
+}.hljs-punctuation,
+.hljs-bullet,
+.hljs-built_in,
+.hljs-keyword,
+.hljs-meta,
+.hljs-meta .hljs-keyword,
+.hljs-selector-attr,
+.hljs-selector-pseudo {
+	color: var(--hljs-base-orange);
+}.hljs-variable,
+.hljs-template-variable,
+.hljs-type,
+.hljs-attribute,
+.hljs-title.class_ {
+	color: var(--hljs-base-yellow);
+}.hljs-string,
+.hljs-meta .hljs-string,
+.hljs-number,
+.hljs-literal,
+.hljs-addition {
+	color: var(--hljs-base-green);
+}.hljs-doctag,
+.hljs-regexp {
+	color: var(--hljs-base-cyan);
+}.hljs-selector-id,
+.hljs-selector-class,
+.hljs-link,
+.hljs-title {
+	color: var(--hljs-base-blue);
+}.hljs-tag,
+.hljs-name,
+.hljs-selector-tag,
+.hljs-attr,
+.hljs-property {
+	color: var(--hljs-base-violet);
+}.hljs-subst {
+	color: var(--hljs-base-magenta);
+}.hljs-emphasis {
+	font-style: italic;
+}.hljs-strong,
+.hljs-section {
+	font-weight: bold;
+}/*** TiddlylWiki Specific Styling ***/.hljs-title.call_ {
+	color: var(--hljs-base-yellow);
+}.hljs-punctuation.filter-run_,
+.hljs-title.filter-op_ {
+	color: var(--hljs-base-blue);
+}.hljs-property.filter-suffix_,
+.hljs-property.filter-op-suffix_ {
+	color: var(--hljs-base-yellow);
+}.hljs-attr.cite_ {
+	font-style: italic;
+}.hljs-string.indirect_ {
+	color: var(--hljs-base-violet);
+}.hljs-meta.error_ {
+	text-decoration: var(--hljs-base-red) wavy underline 1px;;
+}.hljs-punctuation.param_ {
+	color: var(--hljs-base-yellow);
+}/* custom markups */.hljs-link,
+.hljs-underline {
+	text-decoration-line: underline;
+	text-underline-offset: 3px;
+}.hljs-superscript {
+	vertical-align: super;
+	font-size: 75%;        /* Shrinks the text appropriately */
+	line-height: 0;        /* Prevents the superscript from adding extra height to the paragraph line */
+}.hljs-subscript {
+	vertical-align: sub;
+	font-size: 75%;        /* Shrinks the text appropriately */
+	line-height: 0;        /* Prevents the superscript from adding extra height to the paragraph line */
+}.hljs-strikethrough {
+	text-decoration-line: line-through;
+	text-decoration-thickness: 1px;
+}.hljs-highlight {
+	background: #ffff00;
+}.hljs-inline-style {
+	background-image: radial-gradient(circle, currentColor .5px, transparent .6px);
+	background-size: 5px 2px;
+	background-repeat: repeat-x;
+	background-position: bottom left;
+	padding-bottom: 1px;
+}
 nav.tc-menubar {
 	position: fixed;
 	z-index: 850;

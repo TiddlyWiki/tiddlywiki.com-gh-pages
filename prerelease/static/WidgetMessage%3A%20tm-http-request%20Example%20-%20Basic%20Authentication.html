@@ -17,25 +17,25 @@
 <p><div class="tc-static-alert"><div class="tc-static-alert-inner">This page is part of a static HTML representation of the TiddlyWiki at <a class="tc-tiddlylink-external" href="https://tiddlywiki.com/" rel="noopener noreferrer" target="_blank">https://tiddlywiki.com/</a></div></div>
 </p>
 <section class="tc-story-river tc-static-story-river">
-<p><div class="tc-tiddler-frame tc-tiddler-view-frame tc-tiddler-exists  tc-tagged-%24%3A%2Ftags%2FGlobal" data-tags="$:/tags/Global" data-tiddler-title="WidgetMessage: tm-http-request Example - Basic Authentication" role="article"><div class="tc-tiddler-title tc-clearfix"><div class="tc-titlebar"><span class="tc-tiddler-controls"><button aria-expanded="false" aria-label="more" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fmore-tiddler-actions" title="More actions"></button><span class="tc-reveal" hidden="true"></span><button aria-label="Edit this tiddler" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fedit" title="Edit this tiddler"></button><button aria-label="close" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fclose" title="Close this tiddler"></button></span><span><h2 class="tc-title">WidgetMessage: tm-http-request Example - Basic Authentication</h2></span></div><div class="tc-tiddler-info tc-popup-handle tc-reveal" hidden="true"></div></div><div class="tc-reveal"></div><div class="tc-reveal"><div class="tc-subtitle tc-clearfix"></div></div><div class="tc-reveal"><div class="tc-tags-wrapper"><span class="tc-tag-list-item" data-tag-title="$:/tags/Global"><span aria-expanded="false" class="tc-tag-label tc-btn-invisible" draggable="true" style="fill:#333333;color:#333333;"><span class="tc-tag-missing">$:/tags/Global</span></span><span class="tc-drop-down tc-reveal" hidden="true"></span></span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><h2 class="">HTTP Basic Authentication</h2><p><a class="tc-tiddlylink-external" href="https://en.wikipedia.org/wiki/Basic_access_authentication" rel="noopener noreferrer" target="_blank">HTTP Basic Authentication</a> is a simple scheme for HTTP clients pass a username and password to an HTTP server.</p><p>The credentials are passed via the "Authorization" header as the string "Basic " (note the space) followed by the base64-encoded username and password joined with a colon.</p><p>Here is a simple, illustrative example:</p><pre><code>\procedure get-tiddler-list-from-tiddlywiki-server(url,username,password)
-	\procedure completion-get-json()
-	\import [subfilter{$:/core/config/GlobalImportFilter}]
-		&lt;$action-log msg="In completion-get-json"/&gt;
-		&lt;$action-log/&gt;
-	\end completion-get-json
-	&lt;$action-sendmessage
-		$message="tm-http-request"
-		url=&lt;&lt;url&gt;&gt;
-		method="GET"
-		header-Authorization={{{ [&lt;username&gt;addsuffix[:]addsuffix&lt;password&gt;encodebase64[]addprefix[Basic ]] }}}
-		oncompletion=&lt;&lt;completion-get-json&gt;&gt;
-	/&gt;
-\end get-tiddler-list-from-tiddlywiki-server
+<p><div class="tc-tiddler-frame tc-tiddler-view-frame tc-tiddler-exists  tc-tagged-%24%3A%2Ftags%2FGlobal" data-tags="$:/tags/Global" data-tiddler-title="WidgetMessage: tm-http-request Example - Basic Authentication" role="article"><div class="tc-tiddler-title tc-clearfix"><div class="tc-titlebar"><span class="tc-tiddler-controls"><button aria-expanded="false" aria-label="more" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fmore-tiddler-actions" title="More actions"></button><span class="tc-reveal" hidden="true"></span><button aria-label="Edit this tiddler" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fedit" title="Edit this tiddler"></button><button aria-label="close" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fclose" title="Close this tiddler"></button></span><span><h2 class="tc-title">WidgetMessage: tm-http-request Example - Basic Authentication</h2></span></div><div class="tc-tiddler-info tc-popup-handle tc-reveal" hidden="true"></div></div><div class="tc-reveal"></div><div class="tc-reveal"><div class="tc-subtitle tc-clearfix"></div></div><div class="tc-reveal"><div class="tc-tags-wrapper"><span class="tc-tag-list-item" data-tag-title="$:/tags/Global"><span aria-expanded="false" class="tc-tag-label tc-btn-invisible" draggable="true" style="fill:#333333;color:#333333;"><span class="tc-tag-missing">$:/tags/Global</span></span><span class="tc-drop-down tc-reveal" hidden="true"></span></span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><h2 class="">HTTP Basic Authentication</h2><p><a class="tc-tiddlylink-external" href="https://en.wikipedia.org/wiki/Basic_access_authentication" rel="noopener noreferrer" target="_blank">HTTP Basic Authentication</a> is a simple scheme for HTTP clients pass a username and password to an HTTP server.</p><p>The credentials are passed via the "Authorization" header as the string "Basic " (note the space) followed by the base64-encoded username and password joined with a colon.</p><p>Here is a simple, illustrative example:</p><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-keyword">\procedure</span> <span class="hljs-title function_">get-tiddler-list-from-tiddlywiki-server</span><span class="hljs-params">(url,username,password)</span>
+	<span class="hljs-keyword">\procedure</span> <span class="hljs-title function_">completion-get-json</span><span class="hljs-params">()</span>
+	<span class="hljs-keyword">\import</span><span class="language-tiddlywiki-filter"> <span class="hljs-punctuation filter-run_">[</span><span class="hljs-title filter-op_">subfilter</span><span class="hljs-params"><span class="hljs-string indirect_">{$:/core/config/GlobalImportFilter}</span></span><span class="hljs-punctuation filter-run_">]</span></span>
+		<span class="hljs-tag">&lt;<span class="hljs-name">$action-log</span> <span class="hljs-attr">msg</span>=<span class="hljs-string">&quot;In completion-get-json&quot;</span>/&gt;</span>
+		<span class="hljs-tag">&lt;<span class="hljs-name">$action-log</span>/&gt;</span>
+<span class="hljs-keyword">	\end</span> <span class="hljs-title function_">completion-get-json</span>
+	<span class="hljs-tag">&lt;<span class="hljs-name">$action-sendmessage</span>
+		<span class="hljs-attr">$message</span>=<span class="hljs-string">&quot;tm-http-request&quot;</span>
+		<span class="hljs-attr">url</span>=<span class="hljs-subst">&lt;&lt;url&gt;&gt;</span>
+		<span class="hljs-attr">method</span>=<span class="hljs-string">&quot;GET&quot;</span>
+		<span class="hljs-attr">header-Authorization</span>=<span class="hljs-punctuation">{{{</span><span class="language-tiddlywiki-filter"> <span class="hljs-punctuation filter-run_">[</span><span class="hljs-params"><span class="hljs-subst">&lt;username&gt;</span></span><span class="hljs-title filter-op_">addsuffix</span><span class="hljs-params"><span class="hljs-string">[:]</span></span><span class="hljs-title filter-op_">addsuffix</span><span class="hljs-params"><span class="hljs-subst">&lt;password&gt;</span></span><span class="hljs-title filter-op_">encodebase64</span><span class="hljs-params"><span class="hljs-string">[]</span></span><span class="hljs-title filter-op_">addprefix</span><span class="hljs-params"><span class="hljs-string">[Basic ]</span></span><span class="hljs-punctuation filter-run_">]</span> </span><span class="hljs-punctuation">}}}</span>
+		<span class="hljs-attr">oncompletion</span>=<span class="hljs-subst">&lt;&lt;completion-get-json&gt;&gt;</span>
+	/&gt;</span>
+<span class="hljs-keyword">\end</span> <span class="hljs-title function_">get-tiddler-list-from-tiddlywiki-server</span>
 
-&lt;$button&gt;
-&lt;&lt;get-tiddler-list-from-tiddlywiki-server url:"http://127.0.0.1:8080" username:"Joe" password:"Bloggs"&gt;&gt;
+<span class="hljs-tag">&lt;<span class="hljs-name">$button</span>&gt;</span>
+<span class="hljs-punctuation">&lt;&lt;</span><span class="hljs-title call_">get-tiddler-list-from-tiddlywiki-server</span> <span class="hljs-attr">url</span>:<span class="hljs-string">&quot;http://127.0.0.1:8080&quot;</span> <span class="hljs-attr">username</span>:<span class="hljs-string">&quot;Joe&quot;</span> <span class="hljs-attr">password</span>:<span class="hljs-string">&quot;Bloggs&quot;</span><span class="hljs-punctuation">&gt;&gt;</span>
 Download
-&lt;/$button&gt;</code></pre></div>
+<span class="hljs-tag">&lt;/<span class="hljs-name">$button</span>&gt;</span></code></pre></div>
 
 
 </div></p>

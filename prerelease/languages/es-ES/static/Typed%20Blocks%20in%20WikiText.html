@@ -51,32 +51,32 @@ Typed Blocks in WikiText
 <span class="tc-reveal" hidden="true"></span>
 
 
-</span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><p><a class="tc-tiddlylink tc-tiddlylink-resolves" href="WikiText.html">WikiText</a> can include blocks of text that are rendered with an explicit <a class="tc-tiddlylink tc-tiddlylink-resolves" href="ContentType.html">ContentType</a> like this:</p><h2 class="">Image SVG</h2><div class="doc-example"><pre><code>$$$image/svg+xml
-&lt;svg xmlns="http://www.w3.org/2000/svg" width="150" height="100"&gt;
-  &lt;circle cx="100" cy="50" r="40" stroke="black" stroke-width="2" fill="green" /&gt;
-&lt;/svg&gt;
-$$$
-</code></pre><p>Este es su aspecto:</p><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22150%22%20height%3D%22100%22%3E%0A%20%20%3Ccircle%20cx%3D%22100%22%20cy%3D%2250%22%20r%3D%2240%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20fill%3D%22green%22%20%2F%3E%0A%3C%2Fsvg%3E"></div><p>It is also possible to abbreviate the <a class="tc-tiddlylink tc-tiddlylink-resolves" href="ContentType.html">ContentType</a> to a file extension. For example:</p><div class="doc-example"><pre><code>$$$.svg
-&lt;svg xmlns="http://www.w3.org/2000/svg" width="150" height="100"&gt;
-  &lt;circle cx="100" cy="50" r="40" stroke="black" stroke-width="2" fill="red" /&gt;
-&lt;/svg&gt;
-$$$
-</code></pre><p>Este es su aspecto:</p><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22150%22%20height%3D%22100%22%3E%0A%20%20%3Ccircle%20cx%3D%22100%22%20cy%3D%2250%22%20r%3D%2240%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20fill%3D%22red%22%20%2F%3E%0A%3C%2Fsvg%3E"></div><h2 class="">Unknown Type</h2><p>Unknown types render as plain text</p><div class="doc-example"><pre><code>$$$text/unknown
+</span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><p><a class="tc-tiddlylink tc-tiddlylink-resolves" href="WikiText.html">WikiText</a> can include blocks of text that are rendered with an explicit <a class="tc-tiddlylink tc-tiddlylink-resolves" href="ContentType.html">ContentType</a> like this:</p><h2 class="">Image SVG</h2><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-punctuation">$$$</span><span class="hljs-attr">image/svg+xml</span><span class="language-xml">
+<span class="hljs-tag">&lt;<span class="hljs-name">svg</span> <span class="hljs-attr">xmlns</span>=<span class="hljs-string">&quot;http://www.w3.org/2000/svg&quot;</span> <span class="hljs-attr">width</span>=<span class="hljs-string">&quot;150&quot;</span> <span class="hljs-attr">height</span>=<span class="hljs-string">&quot;100&quot;</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">circle</span> <span class="hljs-attr">cx</span>=<span class="hljs-string">&quot;100&quot;</span> <span class="hljs-attr">cy</span>=<span class="hljs-string">&quot;50&quot;</span> <span class="hljs-attr">r</span>=<span class="hljs-string">&quot;40&quot;</span> <span class="hljs-attr">stroke</span>=<span class="hljs-string">&quot;black&quot;</span> <span class="hljs-attr">stroke-width</span>=<span class="hljs-string">&quot;2&quot;</span> <span class="hljs-attr">fill</span>=<span class="hljs-string">&quot;green&quot;</span> /&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">svg</span>&gt;</span>
+</span><span class="hljs-punctuation">$$$</span>
+</code></pre><p>Este es su aspecto:</p><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22150%22%20height%3D%22100%22%3E%0A%20%20%3Ccircle%20cx%3D%22100%22%20cy%3D%2250%22%20r%3D%2240%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20fill%3D%22green%22%20%2F%3E%0A%3C%2Fsvg%3E"></div><p>It is also possible to abbreviate the <a class="tc-tiddlylink tc-tiddlylink-resolves" href="ContentType.html">ContentType</a> to a file extension. For example:</p><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-punctuation">$$$</span><span class="hljs-attr">.svg</span><span class="language-xml">
+<span class="hljs-tag">&lt;<span class="hljs-name">svg</span> <span class="hljs-attr">xmlns</span>=<span class="hljs-string">&quot;http://www.w3.org/2000/svg&quot;</span> <span class="hljs-attr">width</span>=<span class="hljs-string">&quot;150&quot;</span> <span class="hljs-attr">height</span>=<span class="hljs-string">&quot;100&quot;</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">circle</span> <span class="hljs-attr">cx</span>=<span class="hljs-string">&quot;100&quot;</span> <span class="hljs-attr">cy</span>=<span class="hljs-string">&quot;50&quot;</span> <span class="hljs-attr">r</span>=<span class="hljs-string">&quot;40&quot;</span> <span class="hljs-attr">stroke</span>=<span class="hljs-string">&quot;black&quot;</span> <span class="hljs-attr">stroke-width</span>=<span class="hljs-string">&quot;2&quot;</span> <span class="hljs-attr">fill</span>=<span class="hljs-string">&quot;red&quot;</span> /&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">svg</span>&gt;</span>
+</span><span class="hljs-punctuation">$$$</span>
+</code></pre><p>Este es su aspecto:</p><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22150%22%20height%3D%22100%22%3E%0A%20%20%3Ccircle%20cx%3D%22100%22%20cy%3D%2250%22%20r%3D%2240%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20fill%3D%22red%22%20%2F%3E%0A%3C%2Fsvg%3E"></div><h2 class="">Unknown Type</h2><p>Unknown types render as plain text</p><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-punctuation">$$$</span><span class="hljs-attr">text/unknown</span><span class="language-plaintext">
 Some plain text, which will not be //formatted//.
-$$$
-</code></pre><p>Este es su aspecto:</p><pre><code>Some plain text, which will not be //formatted//.</code></pre></div><h2 class="">Specific Type <a class="tc-tiddlylink tc-tiddlylink-resolves" href="WikiText.html">WikiText</a></h2><p>A render type can also be specified, causing a particular text rendering to be displayed. For example:</p><div class="doc-example"><pre><code>$$$text/vnd.tiddlywiki&gt;text/html
-This is ''some'' wikitext
-$$$
-</code></pre><p>Este es su aspecto:</p><pre>&lt;p&gt;This is &lt;strong&gt;some&lt;/strong&gt; wikitext&lt;/p&gt;</pre></div><div class="doc-example"><pre><code>$$$text/vnd.tiddlywiki&gt;text/plain
-This is ''some'' wikitext
-$$$
-</code></pre><p>Este es su aspecto:</p><pre>This is some wikitext</pre></div><h2 class="">CSV Table</h2><div class="doc-example"><pre><code>$$$text/csv
+</span><span class="hljs-punctuation">$$$</span>
+</code></pre><p>Este es su aspecto:</p><pre><code class="language-unknown">Some plain text, which will not be //formatted//.</code></pre></div><h2 class="">Specific Type <a class="tc-tiddlylink tc-tiddlylink-resolves" href="WikiText.html">WikiText</a></h2><p>A render type can also be specified, causing a particular text rendering to be displayed. For example:</p><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-punctuation">$$$</span><span class="hljs-attr">text/vnd.tiddlywiki</span><span class="hljs-punctuation">&gt;</span><span class="hljs-attr">text/html</span><span class="language-plaintext">
+This is &#x27;&#x27;some&#x27;&#x27; wikitext
+</span><span class="hljs-punctuation">$$$</span>
+</code></pre><p>Este es su aspecto:</p><pre>&lt;p&gt;This is &lt;strong&gt;some&lt;/strong&gt; wikitext&lt;/p&gt;</pre></div><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-punctuation">$$$</span><span class="hljs-attr">text/vnd.tiddlywiki</span><span class="hljs-punctuation">&gt;</span><span class="hljs-attr">text/plain</span><span class="language-plaintext">
+This is &#x27;&#x27;some&#x27;&#x27; wikitext
+</span><span class="hljs-punctuation">$$$</span>
+</code></pre><p>Este es su aspecto:</p><pre>This is some wikitext</pre></div><h2 class="">CSV Table</h2><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-punctuation">$$$</span><span class="hljs-attr">text/csv</span><span class="language-plaintext">
 a,b,c
 1,2,3
 4,5,6
 aye,bee,cee
 10,22,42
-$$$
+</span><span class="hljs-punctuation">$$$</span>
 </code></pre><p>Este es su aspecto:</p><div class="" style="overflow-y:auto;overflow-x:auto;-webkit-overflow-scrolling:touch;"><div><table class="tc-csv-table"><tbody><tr><th>a</th><th>b</th><th>c</th></tr><tr><td>1</td><td>2</td><td>3</td></tr><tr><td>4</td><td>5</td><td>6</td></tr><tr><td>aye</td><td>bee</td><td>cee</td></tr><tr><td>10</td><td>22</td><td>42</td></tr></tbody></table></div></div></div></div>
 
 

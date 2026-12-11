@@ -51,53 +51,53 @@ Improvements to Macro Calls in v5.4.0
 <span class="tc-reveal" hidden="true"></span>
 
 
-</span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><div class="doc-example"><pre><code>\define testmacro(one)
-Result: $one$.
-\end testmacro
+</span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-keyword">\define</span> <span class="hljs-title function_">testmacro</span><span class="hljs-params">(one)</span>
+Result<span class="hljs-punctuation">:</span> <span class="hljs-subst">$one$</span>.
+<span class="hljs-keyword">\end</span> <span class="hljs-title function_">testmacro</span>
 
-&lt;&lt;testmacro one={{{ [[There]addprefix[Hello]] }}}&gt;&gt;
+<span class="hljs-punctuation">&lt;&lt;</span><span class="hljs-title call_">testmacro</span> <span class="hljs-attr">one</span>=<span class="hljs-punctuation">{{{</span><span class="language-tiddlywiki-filter"> <span class="hljs-punctuation filter-run_">[</span><span class="hljs-params"><span class="hljs-string">[There]</span></span><span class="hljs-title filter-op_">addprefix</span><span class="hljs-params"><span class="hljs-string">[Hello]</span></span><span class="hljs-punctuation filter-run_">]</span> </span><span class="hljs-punctuation">}}}</span><span class="hljs-punctuation">&gt;&gt;</span>
 </code></pre><p>Este es su aspecto:</p><p>\define testmacro(one)
 Result: $one$.
-\end testmacro</p></div><div class="doc-example"><pre><code>\function testfunction(one)
-[&lt;one&gt;addprefix[Hello]]
-\end testfunction
+\end testmacro</p></div><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-keyword">\function</span> <span class="hljs-title function_">testfunction</span><span class="hljs-params">(one)</span>
+<span class="language-tiddlywiki-filter"><span class="hljs-punctuation filter-run_">[</span><span class="hljs-params"><span class="hljs-subst">&lt;one&gt;</span></span><span class="hljs-title filter-op_">addprefix</span><span class="hljs-params"><span class="hljs-string">[Hello]</span></span><span class="hljs-punctuation filter-run_">]</span>
+</span><span class="hljs-keyword">\end</span> <span class="hljs-title function_">testfunction</span>
 
-&lt;&lt;testfunction one={{{ [[re]addprefix[The]] }}}&gt;&gt;
+<span class="hljs-punctuation">&lt;&lt;</span><span class="hljs-title call_">testfunction</span> <span class="hljs-attr">one</span>=<span class="hljs-punctuation">{{{</span><span class="language-tiddlywiki-filter"> <span class="hljs-punctuation filter-run_">[</span><span class="hljs-params"><span class="hljs-string">[re]</span></span><span class="hljs-title filter-op_">addprefix</span><span class="hljs-params"><span class="hljs-string">[The]</span></span><span class="hljs-punctuation filter-run_">]</span> </span><span class="hljs-punctuation">}}}</span><span class="hljs-punctuation">&gt;&gt;</span>
 </code></pre><p>Este es su aspecto:</p><p>\function testfunction(one)
 [<one>addprefix[Hello]]
 \end testfunction
 
 
 
-&lt;/div&gt;</one></p></div><div class="doc-example"><pre><code>\define testmacro(one)
-Result: $one$.
-\end testmacro
+&lt;/div&gt;</one></p></div><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-keyword">\define</span> <span class="hljs-title function_">testmacro</span><span class="hljs-params">(one)</span>
+Result<span class="hljs-punctuation">:</span> <span class="hljs-subst">$one$</span>.
+<span class="hljs-keyword">\end</span> <span class="hljs-title function_">testmacro</span>
 
-&lt;$text text=&lt;&lt;testmacro one={{{ [[There]addprefix[Hello]] }}}&gt;&gt;/&gt;
+<span class="hljs-tag">&lt;<span class="hljs-name">$text</span> <span class="hljs-attr">text</span>=<span class="hljs-punctuation param_">&lt;&lt;</span><span class="hljs-title call_">testmacro</span> <span class="hljs-attr">one</span>=<span class="hljs-punctuation">{{{</span><span class="language-tiddlywiki-filter"> <span class="hljs-punctuation filter-run_">[</span><span class="hljs-params"><span class="hljs-string">[There]</span></span><span class="hljs-title filter-op_">addprefix</span><span class="hljs-params"><span class="hljs-string">[Hello]</span></span><span class="hljs-punctuation filter-run_">]</span> </span><span class="hljs-punctuation">}}}</span><span class="hljs-punctuation param_">&gt;&gt;</span>/&gt;</span>
 </code></pre><p>Este es su aspecto:</p><p>\define testmacro(one)
 Result: $one$.
-\end testmacro</p></div><div class="doc-example"><pre><code>\function testfunction(one)
-[&lt;one&gt;addprefix[Hello]]
-\end testfunction
+\end testmacro</p></div><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-keyword">\function</span> <span class="hljs-title function_">testfunction</span><span class="hljs-params">(one)</span>
+<span class="language-tiddlywiki-filter"><span class="hljs-punctuation filter-run_">[</span><span class="hljs-params"><span class="hljs-subst">&lt;one&gt;</span></span><span class="hljs-title filter-op_">addprefix</span><span class="hljs-params"><span class="hljs-string">[Hello]</span></span><span class="hljs-punctuation filter-run_">]</span>
+</span><span class="hljs-keyword">\end</span> <span class="hljs-title function_">testfunction</span>
 
-&lt;$text text=&lt;&lt;testfunction one={{{ [[re]addprefix[The]] }}}&gt;&gt;/&gt;
+<span class="hljs-tag">&lt;<span class="hljs-name">$text</span> <span class="hljs-attr">text</span>=<span class="hljs-punctuation param_">&lt;&lt;</span><span class="hljs-title call_">testfunction</span> <span class="hljs-attr">one</span>=<span class="hljs-punctuation">{{{</span><span class="language-tiddlywiki-filter"> <span class="hljs-punctuation filter-run_">[</span><span class="hljs-params"><span class="hljs-string">[re]</span></span><span class="hljs-title filter-op_">addprefix</span><span class="hljs-params"><span class="hljs-string">[The]</span></span><span class="hljs-punctuation filter-run_">]</span> </span><span class="hljs-punctuation">}}}</span><span class="hljs-punctuation param_">&gt;&gt;</span>/&gt;</span>
 </code></pre><p>Este es su aspecto:</p><p>\function testfunction(one)
 [<one>addprefix[Hello]]
 \end testfunction
 
 
 
-&lt;/div&gt;</one></p></div><div class="doc-example"><pre><code>\define innermacro(one)
-:$one$:$one$:
-\end innermacro
+&lt;/div&gt;</one></p></div><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-keyword">\define</span> <span class="hljs-title function_">innermacro</span><span class="hljs-params">(one)</span>
+<span class="hljs-punctuation">:</span><span class="hljs-subst">$one$</span><span class="hljs-punctuation">:</span><span class="hljs-subst">$one$</span><span class="hljs-punctuation">:</span>
+<span class="hljs-keyword">\end</span> <span class="hljs-title function_">innermacro</span>
 
-\define mymacro(param)
-|$param$|$param$|
-\end mymacro
+<span class="hljs-keyword">\define</span> <span class="hljs-title function_">mymacro</span><span class="hljs-params">(param)</span>
+<span class="hljs-punctuation">|</span><span class="hljs-subst">$param$</span><span class="hljs-punctuation">|</span><span class="hljs-subst">$param$</span><span class="hljs-punctuation">|</span>
+<span class="hljs-keyword">\end</span> <span class="hljs-title function_">mymacro</span>
 
-&lt;div class=&lt;&lt;mymacro param={{{ [&lt;innermacro one={{$:/palette}}&gt;addprefix[The palette named ]] }}}&gt;&gt;&gt;
+<span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-punctuation param_">&lt;&lt;</span><span class="hljs-title call_">mymacro</span> <span class="hljs-attr">param</span>=<span class="hljs-punctuation">{{{</span><span class="language-tiddlywiki-filter"> <span class="hljs-punctuation filter-run_">[</span><span class="hljs-params"><span class="hljs-variable">&lt;<span class="hljs-title call_">innermacro</span> <span class="hljs-string">one={{$:/palette}}</span>&gt;</span></span><span class="hljs-title filter-op_">addprefix</span><span class="hljs-params"><span class="hljs-string">[The palette named ]</span></span><span class="hljs-punctuation filter-run_">]</span> </span><span class="hljs-punctuation">}}}</span><span class="hljs-punctuation param_">&gt;&gt;</span>&gt;</span>
 Content
-&lt;/div&gt;
+<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
 </code></pre><p>Tiene este aspecto:</p><p>\define innermacro(one)
 :$one$:$one$:
 \end innermacro</p><p>\define mymacro(param)

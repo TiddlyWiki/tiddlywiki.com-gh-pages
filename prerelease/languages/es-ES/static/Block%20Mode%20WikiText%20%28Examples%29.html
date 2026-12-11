@@ -51,19 +51,19 @@ Block Mode WikiText (Examples)
 <span class="tc-reveal" hidden="true"></span>
 
 
-</span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><p><a class="tc-tiddlylink tc-tiddlylink-resolves" href="Paragraphs%2520in%2520WikiText.html">Paragraphs</a> are the most common <a class="tc-tiddlylink tc-tiddlylink-resolves" href="WikiText.html">WikiText</a>. It is important to know they do not end until a blank line is encountered. Once a paragraph starts the parser will be in <strong>inline mode</strong>. Until that blank line is encountered other <strong>block mode</strong> syntax will be ignored:</p><blockquote class="tc-quote"><div class="doc-example"><pre><code>This is a paragraph.
-Only __//inline mode//__ punctuation is recognised here.
-Block mode punctuation will be &lt;b&gt;ignored&lt;/b&gt; until
+</span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><p><a class="tc-tiddlylink tc-tiddlylink-resolves" href="Paragraphs%2520in%2520WikiText.html">Paragraphs</a> are the most common <a class="tc-tiddlylink tc-tiddlylink-resolves" href="WikiText.html">WikiText</a>. It is important to know they do not end until a blank line is encountered. Once a paragraph starts the parser will be in <strong>inline mode</strong>. Until that blank line is encountered other <strong>block mode</strong> syntax will be ignored:</p><blockquote class="tc-quote"><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes">This is a paragraph.
+Only <span class="hljs-underline">__<span class="hljs-emphasis">//inline mode//</span>__</span> punctuation is recognised here.
+Block mode punctuation will be <span class="hljs-tag">&lt;<span class="hljs-name">b</span>&gt;</span>ignored<span class="hljs-tag">&lt;/<span class="hljs-name">b</span>&gt;</span> until
 the paragraph ends (i.e. a blank line is encountered).
 For example:
-* List item punctuation is ignored
-* So is this horizontal rule:
----
-|tables|are|ignored|
-! headings are ignored
-&lt;&lt;&lt;
+<span class="hljs-bullet">*</span> List item punctuation is ignored
+<span class="hljs-bullet">*</span> So is this horizontal rule:
+<span class="hljs-section">---</span>
+<span class="hljs-punctuation">|</span>tables<span class="hljs-punctuation">|</span>are<span class="hljs-punctuation">|</span>ignored<span class="hljs-punctuation">|</span>
+<span class="hljs-section">! headings are ignored</span>
+<span class="hljs-quote">&lt;&lt;&lt;
 multi-line block quotes are ignored
-&lt;&lt;&lt;
+&lt;&lt;&lt;</span>
 </code></pre><p>Este es su aspecto:</p><p>This is a paragraph.
 Only <u><em>inline mode</em></u> punctuation is recognised here.
 Block mode punctuation will be <b>ignored</b> until
@@ -76,24 +76,24 @@ For example:
 ! headings are ignored
 &lt;&lt;&lt;
 multi-line block quotes are ignored
-&lt;&lt;&lt;</p></div></blockquote><p>To get the parser to recognise the above <strong>block mode</strong> <a class="tc-tiddlylink tc-tiddlylink-resolves" href="WikiText.html">WikiText</a>, a blank line needs to be inserted after the "For example:" line. The blank line will be treated as the end of the paragraph and the parser will start recognising <strong>block mode</strong> punctuation again. Like this:</p><blockquote class="tc-quote"><div class="doc-example"><pre><code>This is a paragraph.
-Only __//inline mode//__ punctuation is recognised here.
-Block mode punctuation will be &lt;b&gt;ignored&lt;/b&gt; until
+&lt;&lt;&lt;</p></div></blockquote><p>To get the parser to recognise the above <strong>block mode</strong> <a class="tc-tiddlylink tc-tiddlylink-resolves" href="WikiText.html">WikiText</a>, a blank line needs to be inserted after the "For example:" line. The blank line will be treated as the end of the paragraph and the parser will start recognising <strong>block mode</strong> punctuation again. Like this:</p><blockquote class="tc-quote"><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes">This is a paragraph.
+Only <span class="hljs-underline">__<span class="hljs-emphasis">//inline mode//</span>__</span> punctuation is recognised here.
+Block mode punctuation will be <span class="hljs-tag">&lt;<span class="hljs-name">b</span>&gt;</span>ignored<span class="hljs-tag">&lt;/<span class="hljs-name">b</span>&gt;</span> until
 the paragraph ends (i.e. a blank line is encountered).
 For example, here is a blank line:
-
-* due to above blank line,
-* list items work
-* the following horizontal rule also works:
----
-|!tables|!work|
-|cell 1| cell 2|
-! Headings work
-&lt;&lt;&lt;
+<span class="hljs-bullet">
+*</span> due to above blank line,
+<span class="hljs-bullet">*</span> list items work
+<span class="hljs-bullet">*</span> the following horizontal rule also works:
+<span class="hljs-section">---</span>
+<span class="hljs-punctuation">|</span><span class="hljs-operator">!</span>tables<span class="hljs-punctuation">|</span><span class="hljs-operator">!</span>work<span class="hljs-punctuation">|</span>
+<span class="hljs-punctuation">|</span>cell 1<span class="hljs-punctuation">|</span><span class="hljs-operator"> </span>cell 2<span class="hljs-punctuation">|</span>
+<span class="hljs-section">! Headings work</span>
+<span class="hljs-quote">&lt;&lt;&lt;
 multi-line block quotes work
-&lt;&lt;&lt;
-; Term
-: Definition of that term
+&lt;&lt;&lt;</span>
+<span class="hljs-bullet">;</span> Term
+<span class="hljs-bullet">:</span> Definition of that term
 Another paragraph can start here, but it will not end until blank line
 </code></pre><p>Este es su aspecto:</p><p>This is a paragraph.
 Only <u><em>inline mode</em></u> punctuation is recognised here.

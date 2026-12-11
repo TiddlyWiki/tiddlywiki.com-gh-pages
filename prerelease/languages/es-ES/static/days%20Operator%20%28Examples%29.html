@@ -61,15 +61,15 @@ days Operator (Examples)
 
 
 </span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><p><div class="doc-example"><span class="tc-reveal"><code>[days[-14]]</code><dd>→ tiddlers modified within the last 14 days</dd><dl><dd><button class="">Try it</button></dd></dl></span><span class="tc-reveal" hidden="true"></span></div></p><p><div class="doc-example"><span class="tc-reveal"><code>[!days:created[-800]]</code><dd>→ tiddlers created more than 800 days ago</dd><dl><dd><button class="">Try it</button></dd></dl></span><span class="tc-reveal" hidden="true"></span></div></p><p>The filter can be used to highlight new items in a list. For example:
-<div class="doc-example"><pre><code>&lt;ul&gt;
-  &lt;$list filter="[tag[ReleaseNotes]!&lt;currentTiddler&gt;!sort[modified]]"&gt;
-    &lt;li&gt;
-      &lt;$link&gt;&lt;$view field="title"/&gt;&lt;/$link&gt;
-      &lt;$list filter="[&lt;currentTiddler&gt;days[-180]]"&gt; @@color:red;^^new^^@@&lt;/$list&gt;
-      &lt;$list filter="[&lt;currentTiddler&gt;days[-500]!days[-180]]"&gt; @@color:black;^^recent^^@@&lt;/$list&gt;
-    &lt;/li&gt;
-  &lt;/$list&gt;
-&lt;/ul&gt;</code></pre><p>Este es su aspecto:</p><p><ul>
+<div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-tag">&lt;<span class="hljs-name">ul</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">$list</span> <span class="hljs-attr">filter</span>=<span class="hljs-string">&quot;<span class="language-tiddlywiki-filter"><span class="hljs-punctuation filter-run_">[</span><span class="hljs-title filter-op_">tag</span><span class="hljs-params"><span class="hljs-string">[ReleaseNotes]</span></span>!<span class="hljs-params"><span class="hljs-subst">&lt;currentTiddler&gt;</span></span><span class="hljs-operator">!</span><span class="hljs-title filter-op_">sort</span><span class="hljs-params"><span class="hljs-string">[modified]</span></span><span class="hljs-punctuation filter-run_">]</span></span>&quot;</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>
+      <span class="hljs-tag">&lt;<span class="hljs-name">$link</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">$view</span> <span class="hljs-attr">field</span>=<span class="hljs-string">&quot;title&quot;</span>/&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">$link</span>&gt;</span>
+      <span class="hljs-tag">&lt;<span class="hljs-name">$list</span> <span class="hljs-attr">filter</span>=<span class="hljs-string">&quot;<span class="language-tiddlywiki-filter"><span class="hljs-punctuation filter-run_">[</span><span class="hljs-params"><span class="hljs-subst">&lt;currentTiddler&gt;</span></span><span class="hljs-title filter-op_">days</span><span class="hljs-params"><span class="hljs-string">[-180]</span></span><span class="hljs-punctuation filter-run_">]</span></span>&quot;</span>&gt;</span> <span class="hljs-inline-style"><span class="hljs-punctuation">@@</span><span class="hljs-attribute">color</span><span class="hljs-punctuation">:</span>red<span class="hljs-punctuation">;</span><span class="hljs-superscript">^^new^^</span><span class="hljs-punctuation">@@</span></span><span class="hljs-tag">&lt;/<span class="hljs-name">$list</span>&gt;</span>
+      <span class="hljs-tag">&lt;<span class="hljs-name">$list</span> <span class="hljs-attr">filter</span>=<span class="hljs-string">&quot;<span class="language-tiddlywiki-filter"><span class="hljs-punctuation filter-run_">[</span><span class="hljs-params"><span class="hljs-subst">&lt;currentTiddler&gt;</span></span><span class="hljs-title filter-op_">days</span><span class="hljs-params"><span class="hljs-string">[-500]</span></span><span class="hljs-operator">!</span><span class="hljs-title filter-op_">days</span><span class="hljs-params"><span class="hljs-string">[-180]</span></span><span class="hljs-punctuation filter-run_">]</span></span>&quot;</span>&gt;</span> <span class="hljs-inline-style"><span class="hljs-punctuation">@@</span><span class="hljs-attribute">color</span><span class="hljs-punctuation">:</span>black<span class="hljs-punctuation">;</span><span class="hljs-superscript">^^recent^^</span><span class="hljs-punctuation">@@</span></span><span class="hljs-tag">&lt;/<span class="hljs-name">$list</span>&gt;</span>
+    <span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+  <span class="hljs-tag">&lt;/<span class="hljs-name">$list</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">ul</span>&gt;</span></code></pre><p>Este es su aspecto:</p><p><ul>
   
     <li>
       <a class="tc-tiddlylink tc-tiddlylink-resolves" href="Release%25205.5.0.html">Release 5.5.0</a>

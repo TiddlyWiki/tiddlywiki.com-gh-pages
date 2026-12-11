@@ -42,9 +42,9 @@ Concatenating variables to create a URL
 </div>
 
 <div class="tc-tiddler-info tc-popup-handle tc-reveal" hidden="true"></div>
-</div><div class="tc-reveal"></div><div class="tc-reveal"><div class="tc-subtitle tc-clearfix">21 octubre 2025 a las 14:27</div></div><div class="tc-reveal"><div class="tc-tags-wrapper"></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><h2 class="">Concatenating strings and variables to create a URL</h2><div class="doc-example"><pre><code>&lt;$let hash={{{ [&lt;currentTiddler&gt;encodeuricomponent[]] }}}&gt;
-&lt;a href=`http://tiddlywiki.com/#`&gt;this tiddler on tiddlywiki.com&lt;/a&gt;
-&lt;/$let&gt;</code></pre><p>Tiene este aspecto:</p><p>
+</div><div class="tc-reveal"></div><div class="tc-reveal"><div class="tc-subtitle tc-clearfix">21 octubre 2025 a las 14:27</div></div><div class="tc-reveal"><div class="tc-tags-wrapper"></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><h2 class="">Concatenating strings and variables to create a URL</h2><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-tag">&lt;<span class="hljs-name">$let</span> <span class="hljs-attr">hash</span>=<span class="hljs-punctuation">{{{</span><span class="language-tiddlywiki-filter"> <span class="hljs-punctuation filter-run_">[</span><span class="hljs-params"><span class="hljs-subst">&lt;currentTiddler&gt;</span></span><span class="hljs-title filter-op_">encodeuricomponent</span><span class="hljs-params"><span class="hljs-string">[]</span></span><span class="hljs-punctuation filter-run_">]</span> </span><span class="hljs-punctuation">}}}</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">`http://tiddlywiki.com/#`</span>&gt;</span>this tiddler on tiddlywiki.com<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">$let</span>&gt;</span></code></pre><p>Tiene este aspecto:</p><p>
 <a href="http://tiddlywiki.com/#">this tiddler on tiddlywiki.com</a>
 </p><p>... y su código HTML es:</p><pre>&lt;p&gt;
 &lt;a href="http://tiddlywiki.com/#"&gt;this tiddler on tiddlywiki.com&lt;/a&gt;

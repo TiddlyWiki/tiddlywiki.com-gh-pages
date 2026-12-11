@@ -17,8 +17,8 @@
 <p><div class="tc-static-alert"><div class="tc-static-alert-inner">This page is part of a static HTML representation of the TiddlyWiki at <a class="tc-tiddlylink-external" href="https://tiddlywiki.com/dev/" rel="noopener noreferrer" target="_blank">https://tiddlywiki.com/dev/</a></div></div>
 </p>
 <section class="tc-story-river tc-static-story-river">
-<p><div class="tc-tiddler-frame tc-tiddler-view-frame tc-tiddler-exists " data-tags="" data-tiddler-title="WidgetSubclassingMechanism" role="article"><div class="tc-tiddler-title tc-clearfix"><div class="tc-titlebar"><span class="tc-tiddler-controls"><button aria-expanded="false" aria-label="more" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fmore-tiddler-actions" title="More actions"></button><span class="tc-reveal" hidden="true"></span><button aria-label="Edit this tiddler" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fedit" title="Edit this tiddler"></button><button aria-label="close" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fclose" title="Close this tiddler"></button></span><span><h2 class="tc-title">WidgetSubclassingMechanism</h2></span></div><div class="tc-tiddler-info tc-popup-handle tc-reveal" hidden="true"></div></div><div class="tc-reveal"></div><div class="tc-reveal"><div class="tc-subtitle tc-clearfix">17th March 2019 at 12:19pm</div></div><div class="tc-reveal"><div class="tc-tags-wrapper"></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><h2 class="">Introduction</h2><p>The widget subclassing mechanism allows widgets to be subclassed with additional methods and properties. The subclassed widgets can either overwrite the existing definition of the baseclass widget, or it can be made available as a new widget</p><p>Widget subclasses are defined in modules of module-type <code>widget-subclass</code>. They should export the following properties:</p><ul><li><strong>baseClass</strong>: the name of the widget class being subclassed</li><li><strong>name</strong>: (optional) the name to be used for the subclassed widget (defaults to overwriting the baseclass widget)</li><li><strong>constructor</strong>: constructor function for creating the widget object</li><li><strong>prototype</strong>: object whose properties are added to the subclass</li></ul><h2 class="">Example</h2><p>Here is an example of a subclass of the checkbox widget that adds logging to the event handler:</p><pre><code>/*\
-title: $:/my-customised-checkbox-widget.js
+<p><div class="tc-tiddler-frame tc-tiddler-view-frame tc-tiddler-exists " data-tags="" data-tiddler-title="WidgetSubclassingMechanism" role="article"><div class="tc-tiddler-title tc-clearfix"><div class="tc-titlebar"><span class="tc-tiddler-controls"><button aria-expanded="false" aria-label="more" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fmore-tiddler-actions" title="More actions"></button><span class="tc-reveal" hidden="true"></span><button aria-label="Edit this tiddler" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fedit" title="Edit this tiddler"></button><button aria-label="close" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fclose" title="Close this tiddler"></button></span><span><h2 class="tc-title">WidgetSubclassingMechanism</h2></span></div><div class="tc-tiddler-info tc-popup-handle tc-reveal" hidden="true"></div></div><div class="tc-reveal"></div><div class="tc-reveal"><div class="tc-subtitle tc-clearfix">17th March 2019 at 12:19pm</div></div><div class="tc-reveal"><div class="tc-tags-wrapper"></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><h2 class="">Introduction</h2><p>The widget subclassing mechanism allows widgets to be subclassed with additional methods and properties. The subclassed widgets can either overwrite the existing definition of the baseclass widget, or it can be made available as a new widget</p><p>Widget subclasses are defined in modules of module-type <code>widget-subclass</code>. They should export the following properties:</p><ul><li><strong>baseClass</strong>: the name of the widget class being subclassed</li><li><strong>name</strong>: (optional) the name to be used for the subclassed widget (defaults to overwriting the baseclass widget)</li><li><strong>constructor</strong>: constructor function for creating the widget object</li><li><strong>prototype</strong>: object whose properties are added to the subclass</li></ul><h2 class="">Example</h2><p>Here is an example of a subclass of the checkbox widget that adds logging to the event handler:</p><pre><code class="hljs language-tiddlywiki" data-highlighted="yes">/*\
+title: <span class="hljs-link">$:/my-customised-checkbox-widget.js</span>
 type: application/javascript
 module-type: widget-subclass
 
@@ -26,12 +26,12 @@ Widget base class
 
 \*/
 
-"use strict";
+&quot;use strict&quot;;
 
-exports.baseClass = "checkbox"; // Extend the &lt;$checkbox&gt; widget
+exports.baseClass = &quot;checkbox&quot;; // Extend the <span class="hljs-tag">&lt;<span class="hljs-name">$checkbox</span>&gt;</span> widget
 
-// Specify a different name to make the subclass available as a new widget instead of overwriting the baseclass:
-// exports.name = "my-enhanced-checkbox";
+<span class="hljs-emphasis">// Specify a different name to make the subclass available as a new widget instead of overwriting the baseclass:
+//</span> exports.name = &quot;my-enhanced-checkbox&quot;;
 
 exports.constructor = function(parseTreeNode,options) {
 	this.initialise(parseTreeNode,options);
@@ -40,10 +40,10 @@ exports.constructor = function(parseTreeNode,options) {
 exports.prototype = {};
 
 exports.prototype.handleChangeEvent = function(event) {
-	// Call the base class handleChangeEvent function
+	<span class="hljs-emphasis">// Call the base class handleChangeEvent function
 	Object.getPrototypeOf(Object.getPrototypeOf(this)).handleChangeEvent.call(this,event);
-	// Print our message
-	console.log("Checkbox status:",this.inputDomNode.checked);
+	//</span> Print our message
+	console.log(&quot;Checkbox status:&quot;,this.inputDomNode.checked);
 };
 </code></pre></div>
 </div></p>

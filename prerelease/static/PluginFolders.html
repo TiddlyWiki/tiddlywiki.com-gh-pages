@@ -27,16 +27,16 @@
 │       ├── plugin.info
 │       └── readme.tid
 ├── tiddlers/
-└── tiddlywiki.info</code></pre><h1 class="">Plugin.info File</h1><p>On the server, plugins can be stored as ordinary JSON tiddlers but it is often more convenient to store them as separate tiddler files within folders. Plugin folders must contain a <code>plugin.info</code> file that contains the metadata for the plugin. It can also optionally identify files external to the plugin folder that should be loaded as tiddlers.</p><p>The <code>plugin.info</code> file should contain the following JSON structure:</p><p>The JSON structure for plugin tiddlers is as follows:</p><pre><code>{
-	"title": "$:/plugins/publisher/name",
-	"name": "name",
-	"description": "An exemplary plugin for demonstration purposes",
-	"author": "JeremyRuston",
-	"version": "1.2.3-alpha3",
-	"core-version": "&gt;=5.0.0",
-	"source": "https://tiddlywiki.com/MyPlugin",
-	"plugin-type": "plugin",
-	"list": "readme license history"
+└── tiddlywiki.info</code></pre><h1 class="">Plugin.info File</h1><p>On the server, plugins can be stored as ordinary JSON tiddlers but it is often more convenient to store them as separate tiddler files within folders. Plugin folders must contain a <code>plugin.info</code> file that contains the metadata for the plugin. It can also optionally identify files external to the plugin folder that should be loaded as tiddlers.</p><p>The <code>plugin.info</code> file should contain the following JSON structure:</p><p>The JSON structure for plugin tiddlers is as follows:</p><pre><code class="hljs language-tiddlywiki" data-highlighted="yes">{
+	&quot;title&quot;: &quot;<span class="hljs-link">$:/plugins/publisher/name</span>&quot;,
+	&quot;name&quot;: &quot;name&quot;,
+	&quot;description&quot;: &quot;An exemplary plugin for demonstration purposes&quot;,
+	&quot;author&quot;: &quot;JeremyRuston&quot;,
+	&quot;version&quot;: &quot;1.2.3-alpha3&quot;,
+	&quot;core-version&quot;: &quot;&gt;=5.0.0&quot;,
+	&quot;source&quot;: &quot;<span class="hljs-link">https://tiddlywiki.com/MyPlugin</span>&quot;,
+	&quot;plugin-type&quot;: &quot;plugin&quot;,
+	&quot;list&quot;: &quot;readme license history&quot;
 }</code></pre><p>By convention, the titles of the individual tiddlers are prefixed with the title of the containing plugin, but they are not restricted to do so.</p><p>Note that if the <code>version</code> field is omitted from a <code>plugin.info</code> file when the plugin folder is packed then it is automatically filled in by the core to the current core version number. This is to ensure that all the core plugins carry the correct version number. Generally plugin authors will want to ensure that they do explicitly specify a version number.
 </p></div>
 

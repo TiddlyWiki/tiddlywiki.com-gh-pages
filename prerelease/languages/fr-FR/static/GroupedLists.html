@@ -18,39 +18,39 @@
 <p><div class="tc-static-alert"><div class="tc-static-alert-inner">This page is part of a static HTML representation of the TiddlyWiki at <a class="tc-tiddlylink-external" href="https://tiddlywiki.com/" rel="noopener noreferrer" target="_blank">https://tiddlywiki.com/</a></div></div>
 </p>
 <section class="tc-story-river tc-static-story-river">
-<p><div class="tc-tiddler-frame tc-tiddler-view-frame tc-tiddler-exists  tc-tagged-ListWidget" data-tags="ListWidget" data-tiddler-title="GroupedLists" role="article"><div class="tc-tiddler-title tc-clearfix"><div class="tc-titlebar"><span class="tc-tiddler-controls"><button aria-expanded="false" aria-label="plus" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fmore-tiddler-actions" title="Actions supplémentaires"></button><span class="tc-reveal" hidden="true"></span><button aria-label="Édite ce tiddler" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fedit" title="Édite ce tiddler"></button><button aria-label="fermer" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fclose" title="Ferme ce tiddler"></button></span><span><h2 class="tc-title">Listes groupées</h2></span></div><div class="tc-tiddler-info tc-popup-handle tc-reveal" hidden="true"></div></div><div class="tc-reveal"></div><div class="tc-reveal"><div class="tc-subtitle tc-clearfix">19 juin 2015 à 15h11</div></div><div class="tc-reveal"><div class="tc-tags-wrapper"><span class="tc-tag-list-item" data-tag-title="ListWidget"><span aria-expanded="false" class="tc-tag-label tc-btn-invisible" draggable="true" style="fill:#333333;color:#333333;">Widget list</span><span class="tc-drop-down tc-reveal" hidden="true"></span></span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><p>Les onglets suivants du menu latéral offrent un exemple de listes groupées créées par imbrication.</p><h2 class="">Option 'types' (de l'onglet plus)</h2><p>Pour l'option <a class="tc-tiddlylink tc-tiddlylink-shadow" href="%2524%253A%252Fcore%252Fui%252FMoreSideBar%252FTypes.html">Types</a>, la sortie de liste filtrée sélectionne chaque valeur trouvée dans le champ <code>type</code>, comme exposé çi-dessous. Le filtre d'entrée filtre les tiddlers (non-système) de ce type.</p><p><pre><code>\whitespace trim
-&lt;$list filter={{$:/core/Filters/TypedTiddlers!!filter}}&gt;
-&lt;div class="tc-menu-list-item"&gt;
-&lt;$view field="type"/&gt;
-&lt;$list filter="[type{!!type}!is[system]sort[title]]"&gt;
-&lt;div class="tc-menu-list-subitem"&gt;
-&lt;$link to={{!!title}}&gt;&lt;$view field="title"/&gt;&lt;/$link&gt;
-&lt;/div&gt;
-&lt;/$list&gt;
-&lt;/div&gt;
-&lt;/$list&gt;
-</code></pre></p><h2 class="">Onglet 'récent'</h2><p>Dans l'onglet <a class="tc-tiddlylink tc-tiddlylink-shadow" href="%2524%253A%252Fcore%252Fui%252FSideBar%252FRecent.html">Récent</a> la liste est générée en utilisant la macro <a class="tc-tiddlylink tc-tiddlylink-missing" href="Macro%2520timeline.html"><code class="doc-var">timeline</code></a>. Ici, la sortie de liste filtre chaque jour trouvé dans le champ <code>modifié</code>, tandis que l'entrée de liste filtre tous les tiddlers datés du même jour dans le champ <code>modifié</code>.</p><p><a class="tc-tiddlylink tc-tiddlylink-shadow" href="%2524%253A%252Fcore%252Fmacros%252Ftimeline.html">$:/core/macros/timeline</a> :</p><p><pre><code>&lt;!-- Override one or both of the following two macros with a global or local macro of the same name 
-if you need to change how titles are displayed on a timeline --&gt;
+<p><div class="tc-tiddler-frame tc-tiddler-view-frame tc-tiddler-exists  tc-tagged-ListWidget" data-tags="ListWidget" data-tiddler-title="GroupedLists" role="article"><div class="tc-tiddler-title tc-clearfix"><div class="tc-titlebar"><span class="tc-tiddler-controls"><button aria-expanded="false" aria-label="plus" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fmore-tiddler-actions" title="Actions supplémentaires"></button><span class="tc-reveal" hidden="true"></span><button aria-label="Édite ce tiddler" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fedit" title="Édite ce tiddler"></button><button aria-label="fermer" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fclose" title="Ferme ce tiddler"></button></span><span><h2 class="tc-title">Listes groupées</h2></span></div><div class="tc-tiddler-info tc-popup-handle tc-reveal" hidden="true"></div></div><div class="tc-reveal"></div><div class="tc-reveal"><div class="tc-subtitle tc-clearfix">19 juin 2015 à 15h11</div></div><div class="tc-reveal"><div class="tc-tags-wrapper"><span class="tc-tag-list-item" data-tag-title="ListWidget"><span aria-expanded="false" class="tc-tag-label tc-btn-invisible" draggable="true" style="fill:#333333;color:#333333;">Widget list</span><span class="tc-drop-down tc-reveal" hidden="true"></span></span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><p>Les onglets suivants du menu latéral offrent un exemple de listes groupées créées par imbrication.</p><h2 class="">Option 'types' (de l'onglet plus)</h2><p>Pour l'option <a class="tc-tiddlylink tc-tiddlylink-shadow" href="%2524%253A%252Fcore%252Fui%252FMoreSideBar%252FTypes.html">Types</a>, la sortie de liste filtrée sélectionne chaque valeur trouvée dans le champ <code>type</code>, comme exposé çi-dessous. Le filtre d'entrée filtre les tiddlers (non-système) de ce type.</p><p><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-keyword">\whitespace</span> <span class="hljs-keyword">trim</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">$list</span> <span class="hljs-attr">filter</span>=<span class="hljs-punctuation">{{</span>$:/core/Filters/TypedTiddlers<span class="hljs-punctuation">!!</span>filter<span class="hljs-punctuation">}}</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;tc-menu-list-item&quot;</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">$view</span> <span class="hljs-attr">field</span>=<span class="hljs-string">&quot;type&quot;</span>/&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">$list</span> <span class="hljs-attr">filter</span>=<span class="hljs-string">&quot;<span class="language-tiddlywiki-filter"><span class="hljs-punctuation filter-run_">[</span><span class="hljs-title filter-op_">type</span><span class="hljs-params"><span class="hljs-string indirect_">{<span class="hljs-punctuation">!!</span>type}</span></span><span class="hljs-operator">!</span><span class="hljs-title filter-op_">is</span><span class="hljs-params"><span class="hljs-string">[system]</span></span><span class="hljs-title filter-op_">sort</span><span class="hljs-params"><span class="hljs-string">[title]</span></span><span class="hljs-punctuation filter-run_">]</span></span>&quot;</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;tc-menu-list-subitem&quot;</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">$link</span> <span class="hljs-attr">to</span>=<span class="hljs-punctuation">{{</span><span class="hljs-punctuation">!!</span>title<span class="hljs-punctuation">}}</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">$view</span> <span class="hljs-attr">field</span>=<span class="hljs-string">&quot;title&quot;</span>/&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">$link</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">$list</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">$list</span>&gt;</span>
+</code></pre></p><h2 class="">Onglet 'récent'</h2><p>Dans l'onglet <a class="tc-tiddlylink tc-tiddlylink-shadow" href="%2524%253A%252Fcore%252Fui%252FSideBar%252FRecent.html">Récent</a> la liste est générée en utilisant la macro <a class="tc-tiddlylink tc-tiddlylink-missing" href="Macro%2520timeline.html"><code class="doc-var">timeline</code></a>. Ici, la sortie de liste filtre chaque jour trouvé dans le champ <code>modifié</code>, tandis que l'entrée de liste filtre tous les tiddlers datés du même jour dans le champ <code>modifié</code>.</p><p><a class="tc-tiddlylink tc-tiddlylink-shadow" href="%2524%253A%252Fcore%252Fmacros%252Ftimeline.html">$:/core/macros/timeline</a> :</p><p><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-comment">&lt;!-- Override one or both of the following two macros with a global or local macro of the same name 
+if you need to change how titles are displayed on a timeline --&gt;</span>
 
-\procedure timeline-title() &lt;$view field="title"/&gt;
-\procedure timeline-link() &lt;$link to={{!!title}}&gt;&lt;&lt;timeline-title&gt;&gt;&lt;/$link&gt;
-\procedure timeline(limit:"100",format:"DDth MMM YYYY",subfilter:"",dateField:"modified")
-\whitespace trim
-&lt;div class="tc-timeline"&gt;
-&lt;$set name="tv-tids" filter=`[!is[system]$(subfilter)$has&lt;dateField&gt;!sort&lt;dateField&gt;limit&lt;limit&gt;]`&gt;
-&lt;$list filter="[enlist&lt;tv-tids&gt;eachday&lt;dateField&gt;]"&gt;
-&lt;div class="tc-menu-list-item"&gt;
-&lt;$view field=&lt;&lt;dateField&gt;&gt; format="date" template=&lt;&lt;format&gt;&gt;/&gt;
-&lt;$list filter=`[enlist&lt;tv-tids&gt;sameday:$(dateField)${!!$(dateField)$}]`&gt;
-&lt;div class="tc-menu-list-subitem"&gt;
-&lt;&lt;timeline-link&gt;&gt;
-&lt;/div&gt;
-&lt;/$list&gt;
-&lt;/div&gt;
-&lt;/$list&gt;
-&lt;/$set&gt;
-&lt;/div&gt;
-\end
+<span class="hljs-keyword">\procedure</span> <span class="hljs-title function_">timeline-title</span><span class="hljs-params">()</span> <span class="hljs-tag">&lt;<span class="hljs-name">$view</span> <span class="hljs-attr">field</span>=<span class="hljs-string">&quot;title&quot;</span>/&gt;</span>
+<span class="hljs-keyword">\procedure</span> <span class="hljs-title function_">timeline-link</span><span class="hljs-params">()</span> <span class="hljs-tag">&lt;<span class="hljs-name">$link</span> <span class="hljs-attr">to</span>=<span class="hljs-punctuation">{{</span><span class="hljs-punctuation">!!</span>title<span class="hljs-punctuation">}}</span>&gt;</span><span class="hljs-subst">&lt;&lt;timeline-title&gt;&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">$link</span>&gt;</span>
+<span class="hljs-keyword">\procedure</span> <span class="hljs-title function_">timeline</span><span class="hljs-params">(limit:<span class="hljs-string">&quot;100&quot;</span>,format:<span class="hljs-string">&quot;DDth MMM YYYY&quot;</span>,subfilter:<span class="hljs-string">&quot;&quot;</span>,dateField:<span class="hljs-string">&quot;modified&quot;</span>)</span>
+<span class="hljs-keyword">\whitespace</span> <span class="hljs-keyword">trim</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;tc-timeline&quot;</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">$set</span> <span class="hljs-attr">name</span>=<span class="hljs-string">&quot;tv-tids&quot;</span> <span class="hljs-attr">filter</span>=<span class="hljs-string">`[!is[system]<span class="hljs-subst">$(subfilter)$</span>has&lt;dateField&gt;!sort&lt;dateField&gt;limit&lt;limit&gt;]`</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">$list</span> <span class="hljs-attr">filter</span>=<span class="hljs-string">&quot;<span class="language-tiddlywiki-filter"><span class="hljs-punctuation filter-run_">[</span><span class="hljs-title filter-op_">enlist</span><span class="hljs-params"><span class="hljs-subst">&lt;tv-tids&gt;</span></span><span class="hljs-title filter-op_">eachday</span><span class="hljs-params"><span class="hljs-subst">&lt;dateField&gt;</span></span><span class="hljs-punctuation filter-run_">]</span></span>&quot;</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;tc-menu-list-item&quot;</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">$view</span> <span class="hljs-attr">field</span>=<span class="hljs-subst">&lt;&lt;dateField&gt;&gt;</span> <span class="hljs-attr">format</span>=<span class="hljs-string">&quot;date&quot;</span> <span class="hljs-attr">template</span>=<span class="hljs-subst">&lt;&lt;format&gt;&gt;</span>/&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">$list</span> <span class="hljs-attr">filter</span>=<span class="hljs-string">`[enlist&lt;tv-tids&gt;sameday:<span class="hljs-subst">$(dateField)$</span>{!!<span class="hljs-subst">$(dateField)$</span>}]`</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">&quot;tc-menu-list-subitem&quot;</span>&gt;</span>
+<span class="hljs-subst">&lt;&lt;timeline-link&gt;&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">$list</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">$list</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">$set</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+<span class="hljs-keyword">\end</span>
 </code></pre></p></div>
 
 

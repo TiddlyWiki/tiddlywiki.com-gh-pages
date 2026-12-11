@@ -51,20 +51,20 @@ Formatting List Results as Tables with CSS - Specified Columns Methods
 <span class="tc-reveal" hidden="true"></span>
 
 
-</span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><p>Sometimes you want the results of a <code>&lt;$list&gt;</code> widget to be formatted in the form of multiple columns, instead of just one straight listing. This method uses ~CSS to set up listing as  columns and assumes that you know how many columns you want.  The method here is to create a style that reflects the number of columns you want your table to be in, and then apply that style to the resulting list output.</p><p>For other table-making techniques see also:</p><ul><li><a class="tc-tiddlylink tc-tiddlylink-resolves" href="Formatting%2520List%2520Results%2520as%2520Tables%2520with%2520CSS%2520-%2520Variable%2520Column%2520Method.html">Formatting List Results as Tables with CSS - Variable Column Method</a></li><li><a class="tc-tiddlylink tc-tiddlylink-resolves" href="Formatting%2520List%2520Results%2520as%2520Tables%2520%2528no%2520CSS%2529.html">Formatting List Results as Tables (no CSS)</a></li></ul><h3 class="">1) Create a tiddler for the columns tagged with <code>$:/tags/Stylesheet</code>, containing:</h3><pre><code>/* FOUR COLUMN MODE */
-.fourcolumns {
-   display:block;
-   column-count:4;
-   column-gap:1em;
-   -moz-column-count:4;
-   -moz-column-gap:1em;
-   -webkit-column-count: 4;
-   -webkit-column-gap:1em;
-}</code></pre><p>Note the various places you need to indicate the number of columns</p><h3 class="">2) Then format your output like this:</h3><pre><code>@@.fourcolumns
-&lt;$list filter="[tag[Filter Operators]]" variable="foo"&gt;
-&lt;&lt;foo&gt;&gt;&lt;br&gt;
-&lt;/$list&gt;
-@@</code></pre><h2 class="">Example showing partial list of filter operators</h2><p class="fourcolumns">
+</span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><p>Sometimes you want the results of a <code>&lt;$list&gt;</code> widget to be formatted in the form of multiple columns, instead of just one straight listing. This method uses ~CSS to set up listing as  columns and assumes that you know how many columns you want.  The method here is to create a style that reflects the number of columns you want your table to be in, and then apply that style to the resulting list output.</p><p>For other table-making techniques see also:</p><ul><li><a class="tc-tiddlylink tc-tiddlylink-resolves" href="Formatting%2520List%2520Results%2520as%2520Tables%2520with%2520CSS%2520-%2520Variable%2520Column%2520Method.html">Formatting List Results as Tables with CSS - Variable Column Method</a></li><li><a class="tc-tiddlylink tc-tiddlylink-resolves" href="Formatting%2520List%2520Results%2520as%2520Tables%2520%2528no%2520CSS%2529.html">Formatting List Results as Tables (no CSS)</a></li></ul><h3 class="">1) Create a tiddler for the columns tagged with <code>$:/tags/Stylesheet</code>, containing:</h3><pre><code class="hljs language-tiddlywiki-filter" data-highlighted="yes"><span class="hljs-string">/*</span> <span class="hljs-string">FOUR</span> <span class="hljs-string">COLUMN</span> <span class="hljs-string">MODE</span> <span class="hljs-string">*/</span>
+<span class="hljs-string">.fourcolumns</span> <span class="hljs-string">{</span>
+   <span class="hljs-string">display:block;</span>
+   <span class="hljs-string">column-count:4;</span>
+   <span class="hljs-string">column-gap:1em;</span>
+   <span class="hljs-operator">-</span><span class="hljs-string">moz-column-count:4;</span>
+   <span class="hljs-operator">-</span><span class="hljs-string">moz-column-gap:1em;</span>
+   <span class="hljs-operator">-</span><span class="hljs-string">webkit-column-count:</span> <span class="hljs-string">4;</span>
+   <span class="hljs-operator">-</span><span class="hljs-string">webkit-column-gap:1em;</span>
+<span class="hljs-string">}</span></code></pre><p>Note the various places you need to indicate the number of columns</p><h3 class="">2) Then format your output like this:</h3><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-punctuation">@@</span><span class="hljs-selector-class">.fourcolumns</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">$list</span> <span class="hljs-attr">filter</span>=<span class="hljs-string">&quot;<span class="language-tiddlywiki-filter"><span class="hljs-punctuation filter-run_">[</span><span class="hljs-title filter-op_">tag</span><span class="hljs-params"><span class="hljs-string">[Filter Operators]</span></span><span class="hljs-punctuation filter-run_">]</span></span>&quot;</span> <span class="hljs-attr">variable</span>=<span class="hljs-string">&quot;foo&quot;</span>&gt;</span>
+<span class="hljs-subst">&lt;&lt;foo&gt;&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">br</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">$list</span>&gt;</span>
+<span class="hljs-punctuation">@@</span></code></pre><h2 class="">Example showing partial list of filter operators</h2><p class="fourcolumns">
 abs Operator<br>
 
 acos Operator<br>

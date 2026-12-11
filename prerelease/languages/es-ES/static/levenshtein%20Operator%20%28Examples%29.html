@@ -60,13 +60,13 @@ levenshtein Operator (Examples)
 <span class="tc-reveal" hidden="true"></span>
 
 
-</span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><p>Determine the Levenshtein distance between two words:</p><p><div class="doc-example"><span class="tc-reveal"><code>[[motel]levenshtein[money]]</code><dl><dd><button class="">Try it</button></dd></dl></span><span class="tc-reveal" hidden="true"></span></div></p><p>List the 10 tiddler titles with the smallest Levenstein distance to "TiddlyWiki":</p><p><div class="doc-example"><pre><code>&lt;ul&gt;
-&lt;$list filter="[all[tiddlers]!is[system]] :sort:number[levenshtein[TiddlyWiki]] :and[first[10]]"&gt;
-&lt;li&gt;
-&lt;$link /&gt; (&lt;$text text={{{ [all[current]levenshtein[TiddlyWiki]] }}} /&gt;)
-&lt;/li&gt;
-&lt;/$list&gt;
-&lt;/ul&gt;
+</span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><p>Determine the Levenshtein distance between two words:</p><p><div class="doc-example"><span class="tc-reveal"><code>[[motel]levenshtein[money]]</code><dl><dd><button class="">Try it</button></dd></dl></span><span class="tc-reveal" hidden="true"></span></div></p><p>List the 10 tiddler titles with the smallest Levenstein distance to "TiddlyWiki":</p><p><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-tag">&lt;<span class="hljs-name">ul</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">$list</span> <span class="hljs-attr">filter</span>=<span class="hljs-string">&quot;<span class="language-tiddlywiki-filter"><span class="hljs-punctuation filter-run_">[</span><span class="hljs-title filter-op_">all</span><span class="hljs-params"><span class="hljs-string">[tiddlers]</span></span><span class="hljs-operator">!</span><span class="hljs-title filter-op_">is</span><span class="hljs-params"><span class="hljs-string">[system]</span></span><span class="hljs-punctuation filter-run_">]</span> <span class="hljs-built_in filter_">:sort</span><span class="hljs-property filter-suffix_">:number</span><span class="hljs-punctuation filter-run_">[</span><span class="hljs-title filter-op_">levenshtein</span><span class="hljs-params"><span class="hljs-string">[TiddlyWiki]</span></span><span class="hljs-punctuation filter-run_">]</span> <span class="hljs-built_in filter_">:and</span><span class="hljs-punctuation filter-run_">[</span><span class="hljs-title filter-op_">first</span><span class="hljs-params"><span class="hljs-string">[10]</span></span><span class="hljs-punctuation filter-run_">]</span></span>&quot;</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">$link</span> /&gt;</span> (<span class="hljs-tag">&lt;<span class="hljs-name">$text</span> <span class="hljs-attr">text</span>=<span class="hljs-punctuation">{{{</span><span class="language-tiddlywiki-filter"> <span class="hljs-punctuation filter-run_">[</span><span class="hljs-title filter-op_">all</span><span class="hljs-params"><span class="hljs-string">[current]</span></span><span class="hljs-title filter-op_">levenshtein</span><span class="hljs-params"><span class="hljs-string">[TiddlyWiki]</span></span><span class="hljs-punctuation filter-run_">]</span> </span><span class="hljs-punctuation">}}}</span> /&gt;</span>)
+<span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">$list</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">ul</span>&gt;</span>
 </code></pre><p>Este es su aspecto:</p><p><ul>
 
 <li>

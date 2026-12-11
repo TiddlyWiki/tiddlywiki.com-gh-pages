@@ -17,33 +17,33 @@
 <p><div class="tc-static-alert"><div class="tc-static-alert-inner">This page is part of a static HTML representation of the TiddlyWiki at <a class="tc-tiddlylink-external" href="https://tiddlywiki.com/dev/" rel="noopener noreferrer" target="_blank">https://tiddlywiki.com/dev/</a></div></div>
 </p>
 <section class="tc-story-river tc-static-story-river">
-<p><div class="tc-tiddler-frame tc-tiddler-view-frame tc-tiddler-exists  tc-tagged-HookMechanism" data-tags="HookMechanism" data-tiddler-title="Hook: th-before-importing" role="article"><div class="tc-tiddler-title tc-clearfix"><div class="tc-titlebar"><span class="tc-tiddler-controls"><button aria-expanded="false" aria-label="more" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fmore-tiddler-actions" title="More actions"></button><span class="tc-reveal" hidden="true"></span><button aria-label="Edit this tiddler" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fedit" title="Edit this tiddler"></button><button aria-label="close" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fclose" title="Close this tiddler"></button></span><span><h2 class="tc-title">Hook: th-before-importing</h2></span></div><div class="tc-tiddler-info tc-popup-handle tc-reveal" hidden="true"></div></div><div class="tc-reveal"></div><div class="tc-reveal"><div class="tc-subtitle tc-clearfix">8th February 2021 at 3:20pm</div></div><div class="tc-reveal"><div class="tc-tags-wrapper"><span class="tc-tag-list-item" data-tag-title="HookMechanism"><span aria-expanded="false" class="tc-tag-label tc-btn-invisible" draggable="true" style="fill:#4e432f;color:#4e432f;"><span class="tc-tag-exists">HookMechanism</span></span><span class="tc-drop-down tc-reveal" hidden="true"></span></span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><p>This hook allows plugins to inspect or modify the <code>importTiddler</code> object <strong>before</strong> any tiddlers are imported. It is invoked after the final "Import" button is clicked, but <strong>before</strong> the selected tiddlers are being imported into the store.</p><p><strong>Intended Usecases</strong>:</p><ul><li>Manipulate the import "selection state"</li><li>Eg: create a customized "log-tiddler" that contains a heading, that should only be written once</li></ul><p><strong>Important</strong>: </p><ul><li>This hook <strong>should not</strong> be used to manpulate the <code>importTiddler.fields.text</code> element!</li><li>If you want to give the users a possibility to verify the imported data, use ùpgraders like: <code>$:/core/modules/upgraders/</code> instead</li><li>If you need to manipulate the imported tiddler content, without default user interaction, consider: <a class="tc-tiddlylink tc-tiddlylink-resolves" href="Hook%253A%2520th-importing-tiddler.html">Hook: th-importing-tiddler</a> instead</li></ul><p>The hook is part of the <code>NavigatorWidget.prototype.handlePerformImportEvent</code> function.</p><p>Hook function parameters:</p><ul><li><strong>importTiddler</strong>: an object, that contains information about "selected / unselected" tiddlers and more</li></ul><p>Return value:</p><ul><li><strong>importTiddler</strong>: object</li></ul><p>The hook must return the <code>importTiddler</code> object. For many usecases the object will be returned unmodified.</p><p><strong>Example code how to implement a hook in your project</strong></p><pre><code>/*\
-title: $:/plugins/&lt;author&gt;/&lt;plugin&gt;/th-before-importing.js
-type: application/javascript
-module-type: startup
+<p><div class="tc-tiddler-frame tc-tiddler-view-frame tc-tiddler-exists  tc-tagged-HookMechanism" data-tags="HookMechanism" data-tiddler-title="Hook: th-before-importing" role="article"><div class="tc-tiddler-title tc-clearfix"><div class="tc-titlebar"><span class="tc-tiddler-controls"><button aria-expanded="false" aria-label="more" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fmore-tiddler-actions" title="More actions"></button><span class="tc-reveal" hidden="true"></span><button aria-label="Edit this tiddler" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fedit" title="Edit this tiddler"></button><button aria-label="close" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fclose" title="Close this tiddler"></button></span><span><h2 class="tc-title">Hook: th-before-importing</h2></span></div><div class="tc-tiddler-info tc-popup-handle tc-reveal" hidden="true"></div></div><div class="tc-reveal"></div><div class="tc-reveal"><div class="tc-subtitle tc-clearfix">8th February 2021 at 3:20pm</div></div><div class="tc-reveal"><div class="tc-tags-wrapper"><span class="tc-tag-list-item" data-tag-title="HookMechanism"><span aria-expanded="false" class="tc-tag-label tc-btn-invisible" draggable="true" style="fill:#4e432f;color:#4e432f;"><span class="tc-tag-exists">HookMechanism</span></span><span class="tc-drop-down tc-reveal" hidden="true"></span></span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><p>This hook allows plugins to inspect or modify the <code>importTiddler</code> object <strong>before</strong> any tiddlers are imported. It is invoked after the final "Import" button is clicked, but <strong>before</strong> the selected tiddlers are being imported into the store.</p><p><strong>Intended Usecases</strong>:</p><ul><li>Manipulate the import "selection state"</li><li>Eg: create a customized "log-tiddler" that contains a heading, that should only be written once</li></ul><p><strong>Important</strong>: </p><ul><li>This hook <strong>should not</strong> be used to manpulate the <code>importTiddler.fields.text</code> element!</li><li>If you want to give the users a possibility to verify the imported data, use ùpgraders like: <code>$:/core/modules/upgraders/</code> instead</li><li>If you need to manipulate the imported tiddler content, without default user interaction, consider: <a class="tc-tiddlylink tc-tiddlylink-resolves" href="Hook%253A%2520th-importing-tiddler.html">Hook: th-importing-tiddler</a> instead</li></ul><p>The hook is part of the <code>NavigatorWidget.prototype.handlePerformImportEvent</code> function.</p><p>Hook function parameters:</p><ul><li><strong>importTiddler</strong>: an object, that contains information about "selected / unselected" tiddlers and more</li></ul><p>Return value:</p><ul><li><strong>importTiddler</strong>: object</li></ul><p>The hook must return the <code>importTiddler</code> object. For many usecases the object will be returned unmodified.</p><p><strong>Example code how to implement a hook in your project</strong></p><pre><code class="hljs language-tiddlywiki-filter" data-highlighted="yes"><span class="hljs-string">/*\</span>
+<span class="hljs-string">title:</span> <span class="hljs-string">$:/plugins/&lt;author&gt;/&lt;plugin&gt;/th-before-importing.js</span>
+<span class="hljs-string">type:</span> <span class="hljs-string">application/javascript</span>
+<span class="hljs-string">module-type:</span> <span class="hljs-string">startup</span>
 
-YOUR DISCRCRIPTION COMES HERE!
+<span class="hljs-string">YOUR</span> <span class="hljs-string">DISCRCRIPTION</span> <span class="hljs-string">COMES</span> <span class="hljs-string">HERE!</span>
 
-\*/
+<span class="hljs-string">\*/</span>
 
-"use strict";
+<span class="hljs-string">&quot;use strict&quot;</span><span class="hljs-string">;</span>
 
-// Export name and synchronous status
-exports.name = "&lt;yournamecomesherewithoutspaces&gt;";
-exports.platforms = ["browser"];
-exports.after = ["startup"];
-exports.synchronous = true;
+<span class="hljs-string">//</span> <span class="hljs-string">Export</span> <span class="hljs-string">name</span> <span class="hljs-string">and</span> <span class="hljs-string">synchronous</span> <span class="hljs-string">status</span>
+<span class="hljs-string">exports.name</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;&lt;yournamecomesherewithoutspaces&gt;&quot;</span><span class="hljs-string">;</span>
+<span class="hljs-string">exports.platforms</span> <span class="hljs-operator">=</span> <span class="hljs-punctuation filter-run_">[</span>&quot;browser&quot;<span class="hljs-punctuation filter-run_">]</span><span class="hljs-string">;</span>
+<span class="hljs-string">exports.after</span> <span class="hljs-operator">=</span> <span class="hljs-punctuation filter-run_">[</span>&quot;startup&quot;<span class="hljs-punctuation filter-run_">]</span><span class="hljs-string">;</span>
+<span class="hljs-string">exports.synchronous</span> <span class="hljs-operator">=</span> <span class="hljs-string">true;</span>
 
-// Define your variables here!
+<span class="hljs-string">//</span> <span class="hljs-string">Define</span> <span class="hljs-string">your</span> <span class="hljs-string">variables</span> <span class="hljs-string">here!</span>
 
-exports.startup = function() {
-	$tw.hooks.addHook("th-before-importing",function(importTiddler) {
+<span class="hljs-string">exports.startup</span> <span class="hljs-operator">=</span> <span class="hljs-string">function()</span> <span class="hljs-string">{</span>
+	<span class="hljs-string">$tw.hooks.addHook(&quot;th-before-importing&quot;,function(importTiddler)</span> <span class="hljs-string">{</span>
 
-// YOUR CODE !
+<span class="hljs-string">//</span> <span class="hljs-string">YOUR</span> <span class="hljs-string">CODE</span> <span class="hljs-string">!</span>
 
-		return importTiddler;
-	});
-};
+		<span class="hljs-string">return</span> <span class="hljs-string">importTiddler;</span>
+	<span class="hljs-string">});</span>
+<span class="hljs-string">};</span>
 </code></pre></div>
 </div></p>
 </section>

@@ -51,19 +51,19 @@ Block Mode WikiText (Examples)
 <span class="tc-reveal" hidden="true"></span>
 
 
-</span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><p><a class="tc-tiddlylink tc-tiddlylink-resolves" href="Paragraphs%2520in%2520WikiText.html">Paragraphs</a> are the most common <a class="tc-tiddlylink tc-tiddlylink-resolves" href="WikiText.html">WikiText</a>. It is important to know they do not end until a blank line is encountered. Once a paragraph starts the parser will be in <strong>inline mode</strong>. Until that blank line is encountered other <strong>block mode</strong> syntax will be ignored:</p><blockquote class="tc-quote"><p><div class="doc-example"><div style="position:relative;"><div style="position:absolute;bottom:0;right:0;"><button class="tc-btn-invisible" title="Copy this text to the clipboard"><svg class="tc-image-copy-clipboard tc-image-button" height="22pt" viewBox="0 0 128 128" width="22pt"><g fill-rule="evenodd"><rect height="8" rx="4" width="33" x="40" y="40"></rect><rect height="8" rx="4" width="17" x="40" y="82"></rect><rect height="8" rx="4" width="17" x="40" y="54"></rect><rect height="8" rx="4" width="33" x="40" y="96"></rect><rect height="8" rx="4" width="12" x="40" y="68"></rect><path d="M40 16H24c-4.419 0-8 3.59-8 8a8.031 8.031 0 000 .01v95.98a8.03 8.03 0 000 .01c0 4.41 3.581 8 8 8h80a7.975 7.975 0 005.652-2.34 7.958 7.958 0 002.348-5.652v-16.016c0-4.414-3.582-7.992-8-7.992-4.41 0-8 3.578-8 7.992V112H32V32h64v8.008C96 44.422 99.582 48 104 48c4.41 0 8-3.578 8-7.992V23.992a7.963 7.963 0 00-2.343-5.651A7.995 7.995 0 00104.001 16H88c0-4.41-3.585-8-8.007-8H48.007C43.588 8 40 11.582 40 16zm4-1.004A4.001 4.001 0 0148 11h32c2.21 0 4 1.797 4 3.996v4.008A4.001 4.001 0 0180 23H48c-2.21 0-4-1.797-4-3.996v-4.008z"></path><rect height="16" rx="8" width="66" x="62" y="64"></rect><path d="M84.657 82.343l-16-16v11.314l16-16a8 8 0 10-11.314-11.314l-16 16a8 8 0 000 11.314l16 16a8 8 0 1011.314-11.314z"></path></g></svg><span class="tc-tiny-gap-left">copy to clipboard</span></button></div></div><pre><code>This is a paragraph.
-Only __//inline mode//__ punctuation is recognised here.
-Block mode punctuation will be &lt;b&gt;ignored&lt;/b&gt; until
+</span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><p><a class="tc-tiddlylink tc-tiddlylink-resolves" href="Paragraphs%2520in%2520WikiText.html">Paragraphs</a> are the most common <a class="tc-tiddlylink tc-tiddlylink-resolves" href="WikiText.html">WikiText</a>. It is important to know they do not end until a blank line is encountered. Once a paragraph starts the parser will be in <strong>inline mode</strong>. Until that blank line is encountered other <strong>block mode</strong> syntax will be ignored:</p><blockquote class="tc-quote"><p><div class="doc-example"><div style="position:relative;"><div style="position:absolute;bottom:0;right:0;"><button class="tc-btn-invisible" title="Copy this text to the clipboard"><svg class="tc-image-copy-clipboard tc-image-button" height="22pt" viewBox="0 0 128 128" width="22pt"><g fill-rule="evenodd"><rect height="8" rx="4" width="33" x="40" y="40"></rect><rect height="8" rx="4" width="17" x="40" y="82"></rect><rect height="8" rx="4" width="17" x="40" y="54"></rect><rect height="8" rx="4" width="33" x="40" y="96"></rect><rect height="8" rx="4" width="12" x="40" y="68"></rect><path d="M40 16H24c-4.419 0-8 3.59-8 8a8.031 8.031 0 000 .01v95.98a8.03 8.03 0 000 .01c0 4.41 3.581 8 8 8h80a7.975 7.975 0 005.652-2.34 7.958 7.958 0 002.348-5.652v-16.016c0-4.414-3.582-7.992-8-7.992-4.41 0-8 3.578-8 7.992V112H32V32h64v8.008C96 44.422 99.582 48 104 48c4.41 0 8-3.578 8-7.992V23.992a7.963 7.963 0 00-2.343-5.651A7.995 7.995 0 00104.001 16H88c0-4.41-3.585-8-8.007-8H48.007C43.588 8 40 11.582 40 16zm4-1.004A4.001 4.001 0 0148 11h32c2.21 0 4 1.797 4 3.996v4.008A4.001 4.001 0 0180 23H48c-2.21 0-4-1.797-4-3.996v-4.008z"></path><rect height="16" rx="8" width="66" x="62" y="64"></rect><path d="M84.657 82.343l-16-16v11.314l16-16a8 8 0 10-11.314-11.314l-16 16a8 8 0 000 11.314l16 16a8 8 0 1011.314-11.314z"></path></g></svg><span class="tc-tiny-gap-left">copy to clipboard</span></button></div></div><pre><code class="hljs language-tiddlywiki" data-highlighted="yes">This is a paragraph.
+Only <span class="hljs-underline">__<span class="hljs-emphasis">//inline mode//</span>__</span> punctuation is recognised here.
+Block mode punctuation will be <span class="hljs-tag">&lt;<span class="hljs-name">b</span>&gt;</span>ignored<span class="hljs-tag">&lt;/<span class="hljs-name">b</span>&gt;</span> until
 the paragraph ends (i.e. a blank line is encountered).
 For example:
-* List item punctuation is ignored
-* So is this horizontal rule:
----
-|tables|are|ignored|
-! headings are ignored
-&lt;&lt;&lt;
+<span class="hljs-bullet">*</span> List item punctuation is ignored
+<span class="hljs-bullet">*</span> So is this horizontal rule:
+<span class="hljs-section">---</span>
+<span class="hljs-punctuation">|</span>tables<span class="hljs-punctuation">|</span>are<span class="hljs-punctuation">|</span>ignored<span class="hljs-punctuation">|</span>
+<span class="hljs-section">! headings are ignored</span>
+<span class="hljs-quote">&lt;&lt;&lt;
 multi-line block quotes are ignored
-&lt;&lt;&lt;
+&lt;&lt;&lt;</span>
 </code></pre><p>That renders as:</p><p>This is a paragraph.
 Only <u><em>inline mode</em></u> punctuation is recognised here.
 Block mode punctuation will be <b>ignored</b> until
@@ -77,24 +77,24 @@ For example:
 &lt;&lt;&lt;
 multi-line block quotes are ignored
 &lt;&lt;&lt;
-</p></div></p></blockquote><p>To get the parser to recognise the above <strong>block mode</strong> <a class="tc-tiddlylink tc-tiddlylink-resolves" href="WikiText.html">WikiText</a>, a blank line needs to be inserted after the "For example:" line. The blank line will be treated as the end of the paragraph and the parser will start recognising <strong>block mode</strong> punctuation again. Like this:</p><blockquote class="tc-quote"><p><div class="doc-example"><div style="position:relative;"><div style="position:absolute;bottom:0;right:0;"><button class="tc-btn-invisible" title="Copy this text to the clipboard"><svg class="tc-image-copy-clipboard tc-image-button" height="22pt" viewBox="0 0 128 128" width="22pt"><g fill-rule="evenodd"><rect height="8" rx="4" width="33" x="40" y="40"></rect><rect height="8" rx="4" width="17" x="40" y="82"></rect><rect height="8" rx="4" width="17" x="40" y="54"></rect><rect height="8" rx="4" width="33" x="40" y="96"></rect><rect height="8" rx="4" width="12" x="40" y="68"></rect><path d="M40 16H24c-4.419 0-8 3.59-8 8a8.031 8.031 0 000 .01v95.98a8.03 8.03 0 000 .01c0 4.41 3.581 8 8 8h80a7.975 7.975 0 005.652-2.34 7.958 7.958 0 002.348-5.652v-16.016c0-4.414-3.582-7.992-8-7.992-4.41 0-8 3.578-8 7.992V112H32V32h64v8.008C96 44.422 99.582 48 104 48c4.41 0 8-3.578 8-7.992V23.992a7.963 7.963 0 00-2.343-5.651A7.995 7.995 0 00104.001 16H88c0-4.41-3.585-8-8.007-8H48.007C43.588 8 40 11.582 40 16zm4-1.004A4.001 4.001 0 0148 11h32c2.21 0 4 1.797 4 3.996v4.008A4.001 4.001 0 0180 23H48c-2.21 0-4-1.797-4-3.996v-4.008z"></path><rect height="16" rx="8" width="66" x="62" y="64"></rect><path d="M84.657 82.343l-16-16v11.314l16-16a8 8 0 10-11.314-11.314l-16 16a8 8 0 000 11.314l16 16a8 8 0 1011.314-11.314z"></path></g></svg><span class="tc-tiny-gap-left">copy to clipboard</span></button></div></div><pre><code>This is a paragraph.
-Only __//inline mode//__ punctuation is recognised here.
-Block mode punctuation will be &lt;b&gt;ignored&lt;/b&gt; until
+</p></div></p></blockquote><p>To get the parser to recognise the above <strong>block mode</strong> <a class="tc-tiddlylink tc-tiddlylink-resolves" href="WikiText.html">WikiText</a>, a blank line needs to be inserted after the "For example:" line. The blank line will be treated as the end of the paragraph and the parser will start recognising <strong>block mode</strong> punctuation again. Like this:</p><blockquote class="tc-quote"><p><div class="doc-example"><div style="position:relative;"><div style="position:absolute;bottom:0;right:0;"><button class="tc-btn-invisible" title="Copy this text to the clipboard"><svg class="tc-image-copy-clipboard tc-image-button" height="22pt" viewBox="0 0 128 128" width="22pt"><g fill-rule="evenodd"><rect height="8" rx="4" width="33" x="40" y="40"></rect><rect height="8" rx="4" width="17" x="40" y="82"></rect><rect height="8" rx="4" width="17" x="40" y="54"></rect><rect height="8" rx="4" width="33" x="40" y="96"></rect><rect height="8" rx="4" width="12" x="40" y="68"></rect><path d="M40 16H24c-4.419 0-8 3.59-8 8a8.031 8.031 0 000 .01v95.98a8.03 8.03 0 000 .01c0 4.41 3.581 8 8 8h80a7.975 7.975 0 005.652-2.34 7.958 7.958 0 002.348-5.652v-16.016c0-4.414-3.582-7.992-8-7.992-4.41 0-8 3.578-8 7.992V112H32V32h64v8.008C96 44.422 99.582 48 104 48c4.41 0 8-3.578 8-7.992V23.992a7.963 7.963 0 00-2.343-5.651A7.995 7.995 0 00104.001 16H88c0-4.41-3.585-8-8.007-8H48.007C43.588 8 40 11.582 40 16zm4-1.004A4.001 4.001 0 0148 11h32c2.21 0 4 1.797 4 3.996v4.008A4.001 4.001 0 0180 23H48c-2.21 0-4-1.797-4-3.996v-4.008z"></path><rect height="16" rx="8" width="66" x="62" y="64"></rect><path d="M84.657 82.343l-16-16v11.314l16-16a8 8 0 10-11.314-11.314l-16 16a8 8 0 000 11.314l16 16a8 8 0 1011.314-11.314z"></path></g></svg><span class="tc-tiny-gap-left">copy to clipboard</span></button></div></div><pre><code class="hljs language-tiddlywiki" data-highlighted="yes">This is a paragraph.
+Only <span class="hljs-underline">__<span class="hljs-emphasis">//inline mode//</span>__</span> punctuation is recognised here.
+Block mode punctuation will be <span class="hljs-tag">&lt;<span class="hljs-name">b</span>&gt;</span>ignored<span class="hljs-tag">&lt;/<span class="hljs-name">b</span>&gt;</span> until
 the paragraph ends (i.e. a blank line is encountered).
 For example, here is a blank line:
-
-* due to above blank line,
-* list items work
-* the following horizontal rule also works:
----
-|!tables|!work|
-|cell 1| cell 2|
-! Headings work
-&lt;&lt;&lt;
+<span class="hljs-bullet">
+*</span> due to above blank line,
+<span class="hljs-bullet">*</span> list items work
+<span class="hljs-bullet">*</span> the following horizontal rule also works:
+<span class="hljs-section">---</span>
+<span class="hljs-punctuation">|</span><span class="hljs-operator">!</span>tables<span class="hljs-punctuation">|</span><span class="hljs-operator">!</span>work<span class="hljs-punctuation">|</span>
+<span class="hljs-punctuation">|</span>cell 1<span class="hljs-punctuation">|</span><span class="hljs-operator"> </span>cell 2<span class="hljs-punctuation">|</span>
+<span class="hljs-section">! Headings work</span>
+<span class="hljs-quote">&lt;&lt;&lt;
 multi-line block quotes work
-&lt;&lt;&lt;
-; Term
-: Definition of that term
+&lt;&lt;&lt;</span>
+<span class="hljs-bullet">;</span> Term
+<span class="hljs-bullet">:</span> Definition of that term
 Another paragraph can start here, but it will not end until blank line
 </code></pre><p>That renders as:</p><p>This is a paragraph.
 Only <u><em>inline mode</em></u> punctuation is recognised here.
