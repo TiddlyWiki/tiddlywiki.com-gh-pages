@@ -1141,7 +1141,8 @@ a.tc-tiddlylink:hover {
 	color: #444444;
 }.tc-sidebar-lists button small {
 	color: #333333;
-}button svg.tc-image-button, button .tc-image-button img {
+}button svg.tc-image-button, button .tc-image-button img,
+.tc-toc-chevron-blank svg.tc-image-button {
 	height: 1em;
 	width: 1em;
 }.tc-unfold-banner {
@@ -1823,6 +1824,20 @@ a.tc-tiddlylink:hover {
 	text-align: start;
 	color: #333333;
 	line-height: 1.4;
+}/* Matches the padding the placeholder had as a button */
+.tc-drop-down .tc-toc-chevron-blank {
+	padding: 0 14px;
+}/* A toc row looks and hovers like the single link it used to be */
+.tc-drop-down .tc-toc-item-row {
+		-webkit-padding-start: 14px;
+	padding-inline-start: 14px;
+}.tc-drop-down .tc-toc-item-row > .tc-toc-link {
+		-webkit-padding-start: 0;
+	padding-inline-start: 0;
+}.tc-drop-down .tc-toc-item-row:hover {
+	background-color: #5778d8;
+}.tc-drop-down .tc-toc-item-row:hover > .tc-toc-link {
+	color: #ffffff;
 }.tc-drop-down .tc-tab-set .tc-tab-buttons button {
 	display: inline-block;
 	width: auto;
@@ -2527,6 +2542,12 @@ a.tc-tiddlylink:hover {
 	font-weight: bold;
 }.tc-table-of-contents li a {
 	font-weight: bold;
+}.tc-toc-item-row {
+	display: flex;
+	align-items: baseline;
+}/* Drop-down links take the full width, which would otherwise squeeze the chevron */
+.tc-toc-item-row > .tc-toc-chevron {
+	flex-shrink: 0;
 }.tc-table-of-contents li li {
 	font-size: 0.95em;
 	font-weight: normal;
@@ -2555,28 +2576,41 @@ a.tc-tiddlylink:hover {
 	border-left: 1px solid #cccccc;
 	border-top: 1px solid #cccccc;
 	border-bottom: 1px solid #cccccc;
-}.tc-tabbed-table-of-contents .tc-table-of-contents .toc-item > a,
+}/* The "> a" selectors keep wikis that override $:/core/macros/toc with the pre-5.5.0 markup styled */
+.tc-tabbed-table-of-contents .tc-table-of-contents .toc-item > a,
 .tc-tabbed-table-of-contents .tc-table-of-contents .toc-item-selected > a {
 	display: block;
+}.tc-tabbed-table-of-contents .tc-table-of-contents .toc-item > a,
+.tc-tabbed-table-of-contents .tc-table-of-contents .toc-item-selected > a {
 	padding: 0.12em 1em 0.12em 0.25em;
-}.tc-tabbed-table-of-contents .tc-table-of-contents .toc-item > a {
+}.tc-tabbed-table-of-contents .tc-table-of-contents .tc-toc-item-row {
+	padding-left: 0.25em;
+}/* The link fills the tab and carries its padding, so the whole tab stays clickable */
+.tc-tabbed-table-of-contents .tc-table-of-contents .tc-toc-item-row > .tc-toc-link {
+	flex-grow: 1;
+	padding: 0.12em 1em 0.12em 0;
+}.tc-tabbed-table-of-contents .tc-table-of-contents .toc-item > .tc-toc-item-row,
+.tc-tabbed-table-of-contents .tc-table-of-contents .toc-item > a {
 	border-top: 1px solid #d8d8d8;
 	border-left: 1px solid #d8d8d8;
 	border-bottom: 1px solid #d8d8d8;
-}.tc-tabbed-table-of-contents .tc-table-of-contents .toc-item > a:hover {
-	text-decoration: none;
+}.tc-tabbed-table-of-contents .tc-table-of-contents .toc-item > .tc-toc-item-row:hover,
+.tc-tabbed-table-of-contents .tc-table-of-contents .toc-item > a:hover {
 	border-top: 1px solid #cccccc;
 	border-left: 1px solid #cccccc;
 	border-bottom: 1px solid #cccccc;
 	background: #cccccc;
-}.tc-tabbed-table-of-contents .tc-table-of-contents .toc-item-selected > a {
+}.tc-tabbed-table-of-contents .tc-table-of-contents .tc-toc-link:hover,
+.tc-tabbed-table-of-contents .tc-table-of-contents .toc-item > a:hover,
+.tc-tabbed-table-of-contents .tc-table-of-contents .toc-item-selected > a:hover {
+	text-decoration: none;
+}.tc-tabbed-table-of-contents .tc-table-of-contents .toc-item-selected > .tc-toc-item-row,
+.tc-tabbed-table-of-contents .tc-table-of-contents .toc-item-selected > a {
 	border-top: 1px solid #cccccc;
 	border-left: 1px solid #cccccc;
 	border-bottom: 1px solid #cccccc;
 	background: #ffffff;
 	margin-right: -1px;
-}.tc-tabbed-table-of-contents .tc-table-of-contents .toc-item-selected > a:hover {
-	text-decoration: none;
 }.tc-tabbed-table-of-contents .tc-tabbed-table-of-contents-content {
 	display: inline-block;
 	vertical-align: top;
