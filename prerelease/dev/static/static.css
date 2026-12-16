@@ -1821,6 +1821,9 @@ a.tc-tiddlylink:hover {
 	background-color: #5778d8;
 }.tc-drop-down .tc-toc-item-row:hover > .tc-toc-link {
 	color: #e5f8fd;
+}.tc-drop-down a.tc-preview-type-button {
+		-webkit-padding-start: 9px;
+	padding-inline-start: 9px;
 }.tc-drop-down .tc-tab-set .tc-tab-buttons button {
 	display: inline-block;
 	width: auto;
@@ -1850,6 +1853,9 @@ a.tc-tiddlylink:hover {
 }.tc-drop-down-bullet {
 	display: inline-block;
 	width: 0.5em;
+}.tc-drop-down-checkmark {
+	display: inline-block;
+	width: 1.1em;
 }.tc-drop-down .tc-tab-contents a {
 	padding: 0 0.5em 0 0.5em;
 }.tc-block-dropdown-wrapper {
