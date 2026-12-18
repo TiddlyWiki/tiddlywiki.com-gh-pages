@@ -3129,6 +3129,9 @@ body.tc-dynaview.tc-dynaview-zoom-factor-4-and-above .tc-dynaview-zoom-visible-4
 body.tc-dynaview.tc-dynaview-zoom-factor-2 .tc-dynaview-zoom-visible-2 {opacity: 1;}
 body.tc-dynaview.tc-dynaview-zoom-factor-3 .tc-dynaview-zoom-visible-3 {opacity: 1;}
 body.tc-dynaview.tc-dynaview-zoom-factor-4 .tc-dynaview-zoom-visible-4 {opacity: 1;}
+button.tc-tiddlylink.tc-freelink, a.tc-tiddlylink.tc-freelink {
+	background-color: #5777d91c;
+}
 .tc-help-panel {
 	position: fixed;
 	bottom: 0;

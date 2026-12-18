@@ -3035,6 +3035,9 @@ a.tc-tiddlylink:hover {
 	width: 100%;
 	display: none;
 }
+button.tc-tiddlylink.tc-freelink, a.tc-tiddlylink.tc-freelink {
+	background-color: #5777d91c;
+}
 /* filter prefix */
 .hljs-property.suffix_ {
   color: #cb4b16;
