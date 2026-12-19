@@ -57,7 +57,7 @@ Conditional Shortcut Syntax
   Not loaded from a file URI
 <span class="hljs-punctuation">&lt;%</span><span class="hljs-keyword">endif</span><span class="hljs-punctuation">%&gt;</span>
 </code></pre><p>Este es su aspecto:</p>
-  Not loaded from a file <a class="tc-tiddlylink tc-tiddlylink-resolves tc-freelink" href="URI.html">URI</a>
+  Not loaded from a file URI
 </div><p>One or more <code>&lt;%elseif%&gt;</code> clauses may be included before the <code>&lt;%else%&gt;</code> clause:</p><div class="doc-example"><pre><code class="hljs language-tiddlywiki" data-highlighted="yes"><span class="hljs-punctuation">&lt;%</span><span class="hljs-keyword">if</span> <span class="language-tiddlywiki-filter"><span class="hljs-punctuation filter-run_">[</span><span class="hljs-params"><span class="hljs-string indirect_">{$:/info/url/protocol}</span></span><span class="hljs-title filter-op_">match</span><span class="hljs-params"><span class="hljs-string">[file:]</span></span><span class="hljs-punctuation filter-run_">]</span> </span><span class="hljs-punctuation">%&gt;</span>
   Loaded from a file URI
 <span class="hljs-punctuation">&lt;%</span><span class="hljs-keyword">elseif</span> <span class="language-tiddlywiki-filter"><span class="hljs-punctuation filter-run_">[</span><span class="hljs-params"><span class="hljs-string indirect_">{$:/info/url/protocol}</span></span><span class="hljs-title filter-op_">match</span><span class="hljs-params"><span class="hljs-string">[https:]</span></span><span class="hljs-punctuation filter-run_">]</span> </span><span class="hljs-punctuation">%&gt;</span>
@@ -92,7 +92,7 @@ Conditional Shortcut Syntax
     It is completely unknown
   
 
-\end</p></div><p>Notes:</p><ul><li>Clauses are parsed in inline mode by default. Force block mode parsing by following the opening <code>&lt;%if %&gt;</code>, <code>&lt;%elseif%&gt;</code> or <code>&lt;%else%&gt;</code> with two line breaks</li><li><a class="tc-tiddlylink tc-tiddlylink-resolves tc-freelink" href="Widgets.html">Widgets</a> and HTML elements must be within a single conditional clause; it is not possible to start an element in one conditional clause and end it in another</li><li>The conditional shortcut syntax cannot contain pragmas such as procedure definitions</li></ul></div>
+\end</p></div><p>Notes:</p><ul><li>Clauses are parsed in inline mode by default. Force block mode parsing by following the opening <code>&lt;%if %&gt;</code>, <code>&lt;%elseif%&gt;</code> or <code>&lt;%else%&gt;</code> with two line breaks</li><li>Widgets and HTML elements must be within a single conditional clause; it is not possible to start an element in one conditional clause and end it in another</li><li>The conditional shortcut syntax cannot contain pragmas such as procedure definitions</li></ul></div>
 
 
 </div></p>
