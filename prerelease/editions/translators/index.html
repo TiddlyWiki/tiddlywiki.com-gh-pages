@@ -287,7 +287,7 @@ Error message and password prompt
 </noscript>
 <!--~~ Ordinary tiddlers ~~-->
 <script class="tiddlywiki-tiddler-store" type="application/json">[
-{"title":"$:/build","commit":"2c8bd559008a09f1df3f00d63b59dad41a127c93","text":"Prerelease built from branch 'master' at commit 2c8bd559008a09f1df3f00d63b59dad41a127c93 of https://github.com/TiddlyWiki/TiddlyWiki5 at 2026-12-19 12:24:40 UTC\n"},
+{"title":"$:/build","commit":"d26fa4fb0afceda590fa6244f3f18ac4a61c1cd0","text":"Prerelease built from branch 'master' at commit d26fa4fb0afceda590fa6244f3f18ac4a61c1cd0 of https://github.com/TiddlyWiki/TiddlyWiki5 at 2026-12-19 12:36:28 UTC\n"},
 {"title":"$:/config/PageControlButtons/Visibility/$:/core/ui/Buttons/advanced-search","text":"hide"},
 {"title":"$:/config/PageControlButtons/Visibility/$:/core/ui/Buttons/close-all","text":"hide"},
 {"title":"$:/config/PageControlButtons/Visibility/$:/core/ui/Buttons/encryption","text":"hide"},
@@ -3386,7 +3386,12 @@ $tw.hooks.invokeHook = function(hookName /*, value,... */) {
 	var args = Array.prototype.slice.call(arguments,1);
 	if($tw.utils.hop($tw.hooks.names,hookName)) {
 		for(var i = 0; i < $tw.hooks.names[hookName].length; i++) {
+			var previousValue = args[0];
 			args[0] = $tw.hooks.names[hookName][i].apply(null,args);
+			// Warn if a hook function forgets return when it is of pipe mode
+			if(args[0] === undefined && previousValue !== undefined) {
+				console.warn("Hook '" + hookName + "' handler at index " + i + " returned undefined. Expected the handler to return the value for the next hook in the chain. Handler function:", $tw.hooks.names[hookName][i]);
+			}
 		}
 	}
 	return args[0];
