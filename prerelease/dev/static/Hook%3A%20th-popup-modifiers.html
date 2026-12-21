@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="generator" content="TiddlyWiki" />
+<meta name="tiddlywiki-version" content="5.5.0-prerelease" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="mobile-web-app-capable" content="yes"/>
+<meta name="format-detection" content="telephone=no">
+<link id="faviconLink" rel="shortcut icon" href="favicon.ico">
+<link rel="stylesheet" href="static.css">
+<title>Hook: th-popup-modifiers: TiddlyWiki/Dev — documentation for developers</title>
+</head>
+<body class="tc-body">
+<p><div class="tc-static-alert"><div class="tc-static-alert-inner">This page is part of a static HTML representation of the TiddlyWiki at <a class="tc-tiddlylink-external" href="https://tiddlywiki.com/dev/" rel="noopener noreferrer" target="_blank">https://tiddlywiki.com/dev/</a></div></div>
+</p>
+<section class="tc-story-river tc-static-story-river">
+<p><div class="tc-tiddler-frame tc-tiddler-view-frame tc-tiddler-exists  tc-tagged-HookMechanism" data-tags="HookMechanism" data-tiddler-title="Hook: th-popup-modifiers" role="article"><div class="tc-tiddler-title tc-clearfix"><div class="tc-titlebar"><span class="tc-tiddler-controls"><button aria-expanded="false" aria-label="more" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fmore-tiddler-actions" title="More actions"></button><span class="tc-reveal" hidden="true"></span><button aria-label="Edit this tiddler" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fedit" title="Edit this tiddler"></button><button aria-label="close" class="tc-btn-invisible tc-btn-%24%3A%2Fcore%2Fui%2FButtons%2Fclose" title="Close this tiddler"></button></span><span><h2 class="tc-title">Hook: th-popup-modifiers</h2></span></div><div class="tc-tiddler-info tc-popup-handle tc-reveal" hidden="true"></div></div><div class="tc-reveal"></div><div class="tc-reveal"><div class="tc-subtitle tc-clearfix"></div></div><div class="tc-reveal"><div class="tc-tags-wrapper"><span class="tc-tag-list-item" data-tag-title="HookMechanism"><span aria-expanded="false" class="tc-tag-label tc-btn-invisible" draggable="true" style="fill:#4e432f;color:#4e432f;"><span class="tc-tag-exists">HookMechanism</span></span><span class="tc-drop-down tc-reveal" hidden="true"></span></span></div></div><div class="tc-tiddler-body tc-clearfix tc-reveal"><p>Since 5.5.0 the reveal widget invokes this hook before starting automatic popup positioning. It passes the list of modifier objects selected by <code>popupModifiers</code> and the reveal widget. Return the list for the next hook. See <a class="tc-tiddlylink tc-tiddlylink-resolves" href="PopupPositionerModules.html">PopupPositionerModules</a> for the modifier API.</p><p>For example, in a browser startup module, add a right-hand fallback to all automatic popups:</p><pre><code class="hljs language-javascript" data-highlighted="yes">$tw.<span class="hljs-property">hooks</span>.<span class="hljs-title function_">addHook</span>(<span class="hljs-string">&quot;th-popup-modifiers&quot;</span>,<span class="hljs-keyword">function</span>(<span class="hljs-params">modifiers,widget</span>) {
+	<span class="hljs-keyword">return</span> modifiers.<span class="hljs-title function_">concat</span>({
+		<span class="hljs-title function_">before</span>(<span class="hljs-params">state</span>) {
+			state.<span class="hljs-property">candidates</span>.<span class="hljs-title function_">push</span>(<span class="hljs-string">&quot;right&quot;</span>);
+		}
+	});
+});</code></pre><p>Direct <a class="tc-tiddlylink tc-tiddlylink-missing" href="JavaScript.html">JavaScript</a> calls to <code>$tw.utils.positionPopup()</code> and <code>$tw.utils.watchPopup()</code> use the supplied modifier objects without invoking this hook.
+</p></div>
+</div></p>
+</section>
+</body>
+</html>
+

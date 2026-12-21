@@ -36,14 +36,18 @@
 }
 .grid-popup .tc-drop-down {
 	padding: 1em;
-	min-width: 15em;
+	max-width: var(–tw-popup-width);
+	max-height: var(–tw-popup-height);
+	overflow: auto;
 }
-</style></p><p>This example demonstrates the use of <code class="doc-attr">positionAllowNegative</code> and <code class="doc-attr">clamp</code> to clamp a popup inside its parent container.</p><p><code class="doc-attr">clamp</code>=<select value="none">
-<option value="none">none</option>
+</style></p><p>This example demonstrates the <code class="doc-attr">clamp</code> attribute.</p><p><code>clamp="auto"</code> flips direction and shifts the popup to reduce overflow. This example uses the available width and height to make large popups scroll.
+The values <code>right</code>, <code>bottom</code>, <code>both</code> shift without flipping (useful when you want a fixed direction). Use <code>none</code> to disable all adjustment.</p><p><code class="doc-attr">clamp</code>=<select value="auto">
+<option value="auto">auto</option>
+<option value="none">none (default)</option>
 <option value="right">right</option>
 <option value="bottom">bottom</option>
 <option value="both">both</option>
-</select></p><p><label class="tc-checkbox "><input type="checkbox"><span> <code class="doc-attr">positionAllowNegative</code></span></label></p><p><code class="doc-attr">position</code>=<select value="below">
+</select></p><p><label class="tc-checkbox "><input type="checkbox"><span> <code class="doc-attr">positionAllowNegative</code> <em>only applies when clamp is not auto</em></span></label></p><p><code class="doc-attr">position</code>=<select value="below">
 <option value="left">left</option>
 <option value="above">above</option>
 <option value="aboveleft">aboveleft</option>
@@ -52,7 +56,7 @@
 <option value="belowleft">belowleft</option>
 <option value="belowright">belowright</option>
 <option value="below">below</option>
-</select></p><p><div class="container">
+</select></p><p>tooltip width=<input class="" max="420" min="140" step="10" type="range" value="260"> px</p><p>tooltip height=<input class="" max="260" min="80" step="10" type="range" value="140"> px</p><p><div class="container">
 	
 		<div class="grid-item">
 			<button aria-expanded="false" class="">Pop Me Up</button>
