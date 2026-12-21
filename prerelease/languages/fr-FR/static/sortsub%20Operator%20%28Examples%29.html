@@ -22,6 +22,7 @@
 <li><strong>compare-by-title-length</strong>: <code>[length[]]</code></li>
 <li><strong>compare-by-text-length</strong>: <code>[get[text]else[]length[]]</code></li>
 <li><strong>compare-by-newest-of-modified-and-created-dates</strong>: <code>[get[modified]else[19700101]]</code></li>
+<li><strong>compare-by-title</strong>: <code>[&lt;currentTiddler&gt;]</code></li>
 </ul></p><p><div class="doc-example">
 <code>[sortsub:number&lt;compare-by-title-length&gt;limit[10]]</code>
 
@@ -65,6 +66,26 @@
 </div></p><p><div class="doc-example">
 <code>[tag[Field Operators]sortsub:date&lt;compare-by-newest-of-modified-and-created-dates&gt;]</code>
 
+
+<span class="tc-reveal">
+	<dl>
+	<dd><button class="">Essayez</button></dd>
+	</dl>
+</span>
+<span class="tc-reveal" hidden="true"></span>
+</div></p><p><div class="doc-example">
+<code>[[b]] [[A]] [[a]] [[B]] +[sortsub:string&lt;compare-by-title&gt;]</code>
+<dd>→ case-sensitive (default)</dd>
+
+<span class="tc-reveal">
+	<dl>
+	<dd><button class="">Essayez</button></dd>
+	</dl>
+</span>
+<span class="tc-reveal" hidden="true"></span>
+</div></p><p><div class="doc-example">
+<code>[[b]] [[A]] [[a]] [[B]] +[sortsub:string:caseinsensitive&lt;compare-by-title&gt;]</code>
+<dd>→ case-insensitive</dd>
 
 <span class="tc-reveal">
 	<dl>
