@@ -1342,7 +1342,15 @@ a.tc-tiddlylink:hover {
 		top: 0px;
 		width: 650px;
 		padding: 42px 42px 42px 42px;
-	}.tc-story-river.tc-static-story-river {
+	}
+	.tc-story-river {
+		transition: margin-right var(--tp-animation-duration) ease-in-out, padding-right var(--tp-animation-duration) ease-in-out;
+	}
+	.tc-sidebar-header {
+		opacity: 1;
+		transition: opacity var(--tp-animation-duration) ease-in-out;
+	}
+.tc-story-river.tc-static-story-river {
 		margin-right: 0;
 		padding-right: 42px;
 	}}@media print {body.tc-body {
